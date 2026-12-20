@@ -105,7 +105,7 @@ body[data-n="1"] #bp,body[data-n="1"] #bn,body[data-n="1"] #cnt{display:none}
 .lvt{display:flex;gap:12px;flex-wrap:wrap}
 .lvt .b{font-size:22px;padding:12px 28px}
 .lvt .b.on{background:var(--ink);color:var(--bg)}
-.lvm{display:grid;grid-template-columns:330px 1fr;gap:28px;height:580px}
+.lvm{display:grid;grid-template-columns:330px 1fr;gap:28px;height:600px}
 .lvp>*{flex-shrink:0}
 .lvp.rv .lq{font-size:20px;line-height:1.35}
 .lvp .lq.long{font-size:22px;line-height:1.35}
@@ -152,7 +152,7 @@ body[data-n="1"] #bp,body[data-n="1"] #bn,body[data-n="1"] #cnt{display:none}
 <svg class="art" viewBox="0 0 600 480" aria-hidden="true"><defs><radialGradient id="hea" cx="34%" cy="30%" r="78%"><stop offset="0" stop-color="#66b6ff"/><stop offset=".42" stop-color="#1d58bd"/><stop offset="1" stop-color="#050f2b"/></radialGradient></defs><circle cx="300" cy="250" r="200" fill="none" stroke="#7fd8ff" stroke-opacity=".25" stroke-width="14"/><circle cx="300" cy="250" r="185" fill="url(#hea)"/><circle cx="300" cy="250" r="230" fill="none" stroke="#ffffff30" stroke-width="1.5" stroke-dasharray="2 10"/><g class="spin2"><g transform="translate(300 20)"><rect x="-44" y="-10" width="26" height="20" fill="#3d7bd9" stroke="#9fd0ff"/><rect x="18" y="-10" width="26" height="20" fill="#3d7bd9" stroke="#9fd0ff"/><rect x="-16" y="-7" width="32" height="14" rx="4" fill="#eef2ff"/></g></g></svg>
 <span class="tag">40 минут</span>
 <h3>Сабақты бастау</h3>
-<p>Толық ашық сабақ: 5 бөлім, 20 бет. Бейне, симулятор, тапсырмалар мен ойындар өз орнымен тұр.</p>
+<p>Толық ашық сабақ: 5 бөлім, 22 бет. Бейне, симулятор, тапсырмалар мен ойындар өз орнымен тұр.</p>
 <span class="go">Бастау →</span>
 </button>
 <button class="tile" data-m="video" style="--c:var(--ice);--d:3" data-a>
@@ -542,10 +542,19 @@ body[data-n="1"] #bp,body[data-n="1"] #bn,body[data-n="1"] #cnt{display:none}
 </div></div>
 </section>
 
-<section class="slide" data-id="levels" data-label="Деңгейлі тапсырмалар">
-<p class="k" data-a>Тапсырмалар</p><h2 data-a style="--d:1">Үш деңгей</h2>
-<div class="lvt" id="lvt" data-a style="--d:2"><button class="b" data-l="solo">Жеке</button><button class="b" data-l="duo">Жұптық</button><button class="b" data-l="group">Топтық</button></div>
-<div class="lvm" data-a style="--d:3"><div class="lvn" id="lvn"></div><div class="lvp" id="lvp"></div></div>
+<section class="slide lvs" data-id="lv-group" data-lv="group" data-label="Топтық жұмыс">
+<p class="k" data-a>1-тапсырма деңгейі</p><h2 data-a style="--d:1">Топтық жұмыс</h2>
+<div class="lvm" data-a style="--d:2"><div class="lvn"></div><div class="lvp"></div></div>
+</section>
+
+<section class="slide lvs" data-id="lv-duo" data-lv="duo" data-label="Жұптық жұмыс">
+<p class="k" data-a>2-тапсырма деңгейі</p><h2 data-a style="--d:1">Жұптық жұмыс</h2>
+<div class="lvm" data-a style="--d:2"><div class="lvn"></div><div class="lvp"></div></div>
+</section>
+
+<section class="slide lvs" data-id="lv-solo" data-lv="solo" data-label="Жеке жұмыс">
+<p class="k" data-a>3-тапсырма деңгейі</p><h2 data-a style="--d:1">Жеке жұмыс</h2>
+<div class="lvm" data-a style="--d:2"><div class="lvn"></div><div class="lvp"></div></div>
 </section>
 
 <section class="slide" data-id="aierr" data-label="Ойын: ЖИ-дің қатесін тап">
@@ -675,7 +684,7 @@ const all=[...stage.children].filter(e=>e.classList.contains('slide'));
 const byId=Object.fromEntries(all.map(s=>[s.dataset.id,s]));
 const DEF=all.map(s=>s.dataset.id).filter(id=>id!=='hub');
 const KEY='salmaq-plan-v1';
-const S={k:3,teams:null,votes:[0,0,0],refl:[0,0,0],done:[],ai:[],aiChecked:false,asked:[],hwUsed:[],lv:'solo',lt:0};
+const S={k:3,teams:null,votes:[0,0,0],refl:[0,0,0],done:[],ai:[],aiChecked:false,asked:[],hwUsed:[],lt:{group:0,duo:0,solo:0}};
 const C=window.SALMAQ?SALMAQ.load():{teamNames:['Лифт','Зымыран','Орбита','Комета'],names:[],hw:[],tasks:[]};
 
 /* ---------- арнайы көмекші: сызба бағыттауышы ---------- */
@@ -721,7 +730,7 @@ addEventListener('resize',fit);fit();
 function loadPlan(){try{const p=JSON.parse(localStorage.getItem(KEY));if(p&&Array.isArray(p.order)){const o=p.order.filter(id=>byId[id]);DEF.forEach(id=>{if(!o.includes(id))o.push(id)});return{order:o,hidden:(p.hidden||[]).filter(id=>byId[id])}}}catch(e){}return{order:[...DEF],hidden:[]}}
 function savePlan(){try{localStorage.setItem(KEY,JSON.stringify(plan))}catch(e){}}
 let plan=loadPlan(),seq=[],cur=0,mode='hub';
-const MODES={video:['video'],games:['levels','aierr','battle'],lab:['sim','exp'],teams:['groups'],formulas:['formulas'],poll:['hook','reflect']};
+const MODES={video:['video'],games:['lv-group','lv-duo','lv-solo','aierr','battle'],lab:['sim','exp'],teams:['groups'],formulas:['formulas'],poll:['hook','reflect']};
 function build(){if(mode==='hub'){seq=['hub'];return}if(MODES[mode]){seq=MODES[mode];return}seq=plan.order.filter(id=>!plan.hidden.includes(id));if(!seq.length)seq=[plan.order[0]]}
 function openMode(m,id){mode=m;build();const n=id?seq.indexOf(id):0;go(n<0?0:n)}
 const isSec=id=>byId[id].hasAttribute('data-sec');
@@ -961,29 +970,29 @@ const SIM=(()=>{
 hooks.sim=SIM;
 $$('[data-rev]').forEach(b=>b.onclick=()=>{b.nextElementSibling.classList.add('show');b.remove()});
 
-/* ---------- 4. деңгейлі тапсырмалар ---------- */
+/* ---------- 4. деңгейлі тапсырмалар: топтық, жұптық, жеке ---------- */
 const LV={solo:['Жеке','var(--ice)'],duo:['Жұптық','var(--gold)'],group:['Топтық','var(--fire)']};
-function drawLv(){
- const list=C.tasks.filter(t=>t.lvl===S.lv);
- if(S.lt>=list.length)S.lt=0;
- $$('#lvt .b').forEach(b=>b.classList.toggle('on',b.dataset.l===S.lv));
- const col=LV[S.lv][1];
- $('#lvn').style.setProperty('--c',col);$('#lvp').style.setProperty('--c',col);
- $('#lvp').classList.remove('rv');
- $('#lvn').innerHTML=list.map((t,i)=>'<button data-i="'+i+'" class="'+(i===S.lt?'on':'')+'">'+esc(t.t)+(t.team?'<small>'+esc(t.team)+' тобы</small>':'')+'</button>').join('')||'<p class="small">Бұл деңгейде тапсырма жоқ. admin.html арқылы қосуға болады.</p>';
- const t=list[S.lt];
- if(!t){$('#lvp').innerHTML='';return}
- $('#lvp').innerHTML='<h3>'+esc(LV[S.lv][0])+(t.team?' · '+esc(t.team)+' тобы':'')+' · '+(+t.pts||0)+' ұпай</h3><p class="lq'+(t.q.length>420?' long':'')+'">'+esc(t.q)+'</p><button class="b" id="lvs" style="align-self:start">Жауабын көрсету</button><p class="la" id="lva">'+esc(t.a)+'</p><div class="awd" id="lvw">'+S.teams.map((tm,j)=>'<button class="b" data-t="'+j+'" style="border-color:'+tm.c+';color:'+tm.c+'">+'+(+t.pts||0)+' · '+esc(tm.n)+'</button>').join('')+'<button class="b" data-t="-1">Ешкім</button></div>';
+function drawLv(sec){
+ const lv=sec.dataset.lv,list=C.tasks.filter(t=>t.lvl===lv),col=LV[lv][1];
+ if(S.lt[lv]>=list.length)S.lt[lv]=0;
+ const nav=sec.querySelector('.lvn'),pan=sec.querySelector('.lvp');
+ nav.style.setProperty('--c',col);pan.style.setProperty('--c',col);pan.classList.remove('rv');
+ nav.innerHTML=list.map((t,i)=>'<button data-i="'+i+'" class="'+(i===S.lt[lv]?'on':'')+'">'+esc(t.t)+(t.team?'<small>'+esc(t.team)+' тобы</small>':'')+'</button>').join('')||'<p class="small">Бұл деңгейде тапсырма жоқ. admin.html арқылы қосуға болады.</p>';
+ const t=list[S.lt[lv]];
+ if(!t){pan.innerHTML='';return}
+ pan.innerHTML='<h3>'+esc(LV[lv][0])+(t.team?' · '+esc(t.team)+' тобы':'')+' · '+(+t.pts||0)+' ұпай</h3><p class="lq'+(t.q.length>420?' long':'')+'">'+esc(t.q)+'</p><button class="b rvb" style="align-self:start">Жауабын көрсету</button><p class="la">'+esc(t.a)+'</p><div class="awd">'+S.teams.map((tm,j)=>'<button class="b" data-t="'+j+'" style="border-color:'+tm.c+';color:'+tm.c+'">+'+(+t.pts||0)+' · '+esc(tm.n)+'</button>').join('')+'<button class="b" data-t="-1">Ешкім</button></div>';
 }
-$('#lvt').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;S.lv=b.dataset.l;S.lt=0;drawLv()});
-$('#lvn').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;S.lt=+b.dataset.i;drawLv()});
-$('#lvp').addEventListener('click',e=>{
- if(e.target.id==='lvs'){$('#lva').classList.add('show');$('#lvp').classList.add('rv');$('#lvw').classList.add('show');e.target.style.display='none';return}
- const b=e.target.closest('#lvw [data-t]');if(!b)return;
- const j=+b.dataset.t,t=C.tasks.filter(x=>x.lvl===S.lv)[S.lt];
- if(j>=0&&S.teams[j]){S.teams[j].s+=(+t.pts||0);b.textContent='✓ '+b.textContent}
+$$('.lvs').forEach(sec=>{
+ const lv=sec.dataset.lv;
+ sec.querySelector('.lvn').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;S.lt[lv]=+b.dataset.i;drawLv(sec)});
+ sec.querySelector('.lvp').addEventListener('click',e=>{
+  if(e.target.classList.contains('rvb')){const p=sec.querySelector('.lvp');p.querySelector('.la').classList.add('show');p.querySelector('.awd').classList.add('show');p.classList.add('rv');e.target.style.display='none';return}
+  const b=e.target.closest('.awd [data-t]');if(!b)return;
+  const j=+b.dataset.t,t=C.tasks.filter(x=>x.lvl===lv)[S.lt[lv]];
+  if(j>=0&&S.teams[j]&&!b.dataset.done){S.teams[j].s+=(+t.pts||0);b.dataset.done=1;b.textContent='✓ '+b.textContent}
+ });
+ hooks['lv-'+lv]={enter(){drawLv(sec)}};
 });
-hooks.levels={enter:drawLv};
 
 /* ---------- 4. ЖИ қатесі ---------- */
 const AI=[
