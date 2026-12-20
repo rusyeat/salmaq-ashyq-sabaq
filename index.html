@@ -474,9 +474,9 @@ body[data-n="1"] #bp,body[data-n="1"] #bn,body[data-n="1"] #cnt{display:none}
  <text id="issl" class="sl" style="fill:var(--ink);font-weight:800">ХҒС</text>
 </g>
 <g id="teams3" opacity="0" font-family="Manrope,sans-serif">
-<g id="tc0" opacity="0" transform="translate(70 60)"><rect width="440" height="320" rx="28" fill="#ffffff0b" stroke="#ff6b3d" stroke-opacity=".6" stroke-width="2"/><text x="30" y="62" font-size="36" font-weight="800" fill="#ff6b3d">Лифт тобы</text><text x="30" y="122" font-size="25" fill="#eef2ff">Динамометр + жүк</text><text x="30" y="166" font-size="23" fill="#8f99b8">Тыныштық · жоғары · төмен</text><text x="30" y="262" font-size="30" font-weight="700" font-family="JetBrains Mono,monospace" fill="#f6c453">P = m(g ± a)</text></g>
-<g id="tc1" opacity="0" transform="translate(540 60)"><rect width="440" height="320" rx="28" fill="#ffffff0b" stroke="#7fd8ff" stroke-opacity=".6" stroke-width="2"/><text x="30" y="62" font-size="36" font-weight="800" fill="#7fd8ff">Зымыран тобы</text><text x="30" y="122" font-size="25" fill="#eef2ff">m = 70 кг, a = 5 м/с²</text><text x="30" y="166" font-size="23" fill="#8f99b8">g = 10 м/с²</text><text x="30" y="262" font-size="30" font-weight="700" font-family="JetBrains Mono,monospace" fill="#f6c453">P = 70 · 15 = 1050 Н</text></g>
-<g id="tc2" opacity="0" transform="translate(1010 60)"><rect width="440" height="320" rx="28" fill="#ffffff0b" stroke="#c9f27a" stroke-opacity=".6" stroke-width="2"/><text x="30" y="62" font-size="36" font-weight="800" fill="#c9f27a">Орбита тобы</text><text x="30" y="122" font-size="25" fill="#eef2ff">Төрт сурет зерттеледі</text><text x="30" y="166" font-size="23" fill="#8f99b8">Салмақсыздық шарты</text><text x="30" y="262" font-size="30" font-weight="700" font-family="JetBrains Mono,monospace" fill="#f6c453">a = g ⇒ P = 0</text></g>
+<g id="tc0" opacity="0" transform="translate(70 135)"><rect width="440" height="300" rx="28" fill="#ffffff0b" stroke="#ff6b3d" stroke-opacity=".6" stroke-width="2"/><text x="30" y="62" font-size="36" font-weight="800" fill="#ff6b3d">Лифт тобы</text><text x="30" y="122" font-size="25" fill="#eef2ff">Динамометр + жүк</text><text x="30" y="166" font-size="23" fill="#8f99b8">Тыныштық · жоғары · төмен</text><text x="30" y="262" font-size="30" font-weight="700" font-family="JetBrains Mono,monospace" fill="#f6c453">P = m(g ± a)</text></g>
+<g id="tc1" opacity="0" transform="translate(540 135)"><rect width="440" height="300" rx="28" fill="#ffffff0b" stroke="#7fd8ff" stroke-opacity=".6" stroke-width="2"/><text x="30" y="62" font-size="36" font-weight="800" fill="#7fd8ff">Зымыран тобы</text><text x="30" y="122" font-size="25" fill="#eef2ff">m = 70 кг, a = 5 м/с²</text><text x="30" y="166" font-size="23" fill="#8f99b8">g = 10 м/с²</text><text x="30" y="262" font-size="30" font-weight="700" font-family="JetBrains Mono,monospace" fill="#f6c453">P = 70 · 15 = 1050 Н</text></g>
+<g id="tc2" opacity="0" transform="translate(1010 135)"><rect width="440" height="300" rx="28" fill="#ffffff0b" stroke="#c9f27a" stroke-opacity=".6" stroke-width="2"/><text x="30" y="62" font-size="36" font-weight="800" fill="#c9f27a">Орбита тобы</text><text x="30" y="122" font-size="25" fill="#eef2ff">Төрт сурет зерттеледі</text><text x="30" y="166" font-size="23" fill="#8f99b8">Салмақсыздық шарты</text><text x="30" y="262" font-size="30" font-weight="700" font-family="JetBrains Mono,monospace" fill="#f6c453">a = g ⇒ P = 0</text></g>
 </g>
 </svg>
 <div class="fm f" id="vfm"></div>
@@ -905,7 +905,7 @@ $('#vote').addEventListener('contextmenu',e=>{const b=e.target.closest('.opt');i
 
 /* ---------- 2. анимациялық бейне ---------- */
 const V=(()=>{
- /*DUR*/const DUR=[29,31,32,29,29,29,35];
+ /*DUR*/const DUR=[29,32,33,31,27,30,36];
  const CH=[
   {d:DUR[0],t:'Тірек',x:'Таразыда тұрған адамға екі күш әсер етеді: Жердің тартуы mg төмен және тіректің реакция күші N жоғары. Тыныштықта олар тең. Массасы 60 кг болса, mg = 588 Н.',f:'N = mg',P:588,a:0},
   {d:DUR[1],t:'Салмақ',x:'Дене тіректі басады: бұл күш — дененің салмағы P. Ол тірекке түсіріледі. Ньютонның үшінші заңы бойынша P мен N тең.',f:'P = N = mg',P:588,a:0},
@@ -923,7 +923,7 @@ const V=(()=>{
  vch.innerHTML=CH.map((c,i)=>`<button data-i="${i}"><i><span></span></i>${i+1}. ${esc(c.t)}</button>`).join('');
  const segs=[...vch.children];
  /* ElevenLabs дауысының файлын media/ папкасына салып, мына жолға жазыңыз, мысалы 'media/dauys.mp3'. Дауыс бейнемен бірге ойнайды. */
- const VOICE='';
+ const VOICE='media/dauys.mp3';
  const au=VOICE?new Audio(VOICE):null;
  let t=0,play=false,last=0,ci=-1,raf=0;
  const idx=t=>{let i=CH.length-1;while(i>0&&t<ST[i])i--;return i};
