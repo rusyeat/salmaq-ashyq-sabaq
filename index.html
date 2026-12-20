@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Дененің салмағы. Салмақсыздық</title>
+<meta name="claude:search" content="9-сынып физикасына арналған «Дененің салмағы. Салмақсыздық» ашық сабағының кинематографиялық презентация-сайты. Бес бөлім, әрқайсысының алдында титул беті; ішінде анимациялық инфографика-бейне, лифт симуляторы, топқа бөлу, «ЖИ қатесін тап» және командалық жарыс ойындары, формулалар картасы. Беттер ← → батырмаларымен ауысады, жоспар панелінен беттердің ретін өзгертуге болады. Қараңғы ғарыштық стиль, слайд-шоу.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Montserrat:wght@800&family=Manrope:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04060c;--ink:#eef2ff;--dim:#8f99b8;--soft:#c9d1ea;--line:#ffffff1c;--card:#ffffff08;--fire:#ff6b3d;--ice:#7fd8ff;--lime:#c9f27a;--gold:#f6c453;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;color:var(--ink);overflow:hidden;background:radial-gradient(60% 50% at 82% 8%,#1b2a5e66,transparent 70%),radial-gradient(50% 45% at 6% 96%,#ff6b3d26,transparent 70%),var(--bg)}
+body{font:26px/1.45 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Unbounded,Montserrat,Manrope,Arial,sans-serif;font-weight:800;margin:0;line-height:1.06}
+p{margin:0}button{font:inherit;color:inherit}
+.f{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-a]{opacity:1!important}}
+</style>
+</head>
+<body>
+<style>
+#sky{position:fixed;inset:0;width:100vw;height:100vh;display:block}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:4;background:radial-gradient(120% 95% at 50% 45%,transparent 58%,#000b 100%)}
+#fx::after{content:"";position:absolute;inset:0;opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+#stage{position:fixed;left:50%;top:50%;width:1600px;height:900px;margin:-450px 0 0 -800px;transform:scale(var(--k,1));z-index:2}
+.slide{position:absolute;inset:0;padding:80px 110px 104px;display:flex;flex-direction:column;justify-content:center;gap:26px;opacity:0;visibility:hidden;transform:scale(1.035);transition:opacity .8s ease,visibility .8s,transform 1.1s cubic-bezier(.16,.8,.2,1)}
+.slide.on{opacity:1;visibility:visible;transform:none}
+[data-a]{opacity:0}
+.on [data-a]{animation:rise 1s cubic-bezier(.16,.8,.2,1) forwards;animation-delay:calc(var(--d,0) * 110ms + 250ms)}
+@keyframes rise{from{opacity:0;transform:translateY(34px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.k{font-size:20px;font-weight:800;color:var(--fire);letter-spacing:.03em}
+h2{font-size:62px;letter-spacing:-.01em}
+.lead{font-size:30px;color:var(--soft);max-width:30em}
+.small{font-size:22px;color:var(--dim)}
+.b{font-size:20px;font-weight:700;padding:13px 24px;border-radius:999px;border:1px solid var(--line);background:#ffffff0d;cursor:pointer;transition:background .2s,transform .15s,border-color .2s}
+.b:hover{background:#ffffff1c}.b:active{transform:scale(.97)}
+.b.p{background:var(--fire);border-color:transparent;color:#1b0a03}
+.b.p:hover{background:#ff8459}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+.arw line{stroke:currentColor;stroke-width:5;stroke-linecap:round}.arw path{fill:currentColor}.arw text{fill:currentColor;font:700 21px "JetBrains Mono",monospace;dominant-baseline:middle}
+.sl{fill:var(--dim);font:600 17px Manrope,sans-serif}
+.rd{fill:var(--gold);font:700 27px "JetBrains Mono",monospace}
+#prog{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--fire),var(--gold));box-shadow:0 0 14px var(--fire);transition:width .7s cubic-bezier(.16,.8,.2,1);z-index:5}
+#ctl{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:#0a0f1fd9;backdrop-filter:blur(10px);border:1px solid var(--line);font:600 15px Manrope,sans-serif;transition:opacity .5s;z-index:5}
+#ctl.hide{opacity:0}
+#ctl button{background:none;border:0;border-radius:999px;cursor:pointer;min-width:44px;min-height:44px;font-size:18px}
+#ctl button:hover{background:#ffffff16}
+#cnt{color:var(--dim);padding:0 8px;font-variant-numeric:tabular-nums}
+#rot{display:none}
+@media (orientation:portrait) and (max-width:760px){#rot{display:block;position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:6;font:600 14px Manrope,sans-serif;padding:8px 14px;border-radius:999px;background:#ff6b3d;color:#1b0a03;white-space:nowrap}}
+#plan{position:fixed;top:0;right:0;bottom:0;width:min(430px,92vw);background:#080c18f5;backdrop-filter:blur(14px);border-left:1px solid var(--line);z-index:7;padding:22px;overflow:auto;font:15px/1.4 Manrope,sans-serif;transform:translateX(105%);transition:transform .45s cubic-bezier(.16,.8,.2,1)}
+#plan.open{transform:none}
+#plan h3{font-size:20px}
+#plan .small{font-size:13px;margin:8px 0}
+#plist{list-style:none;padding:0;margin:10px 0 16px;display:grid;gap:4px}
+#plist li{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:12px;border:1px solid transparent}
+#plist li.sec{margin-top:10px;background:#ff6b3d14;border-color:#ff6b3d40;font-weight:800}
+#plist li.cur{border-color:var(--ice)}
+#plist li.hid{opacity:.4}
+#plist .lab{flex:1;cursor:pointer;padding:6px 0}
+#plist button{background:#ffffff10;border:0;border-radius:8px;width:34px;height:34px;cursor:pointer}
+#plist button:hover{background:#ffffff22}
+#pclose{background:#ffffff10;border:0;border-radius:10px;width:40px;height:40px;cursor:pointer}
+</style>
+<style>
+.hub{padding:54px 90px 100px;gap:22px;justify-content:flex-start}
+.hub .top{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.hub h1{font-size:66px;letter-spacing:-.02em}
+.hub h1 em{font-style:normal;background:linear-gradient(95deg,var(--fire),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hub .hint{font-size:17px;color:var(--dim);text-align:right;line-height:1.6;white-space:nowrap}
+.hub .hint kbd{font:700 15px "JetBrains Mono",monospace;padding:2px 8px;border-radius:7px;background:#ffffff14;border:1px solid var(--line);color:var(--soft)}
+.hgrid{display:grid;grid-template-columns:540px 1fr 1fr;grid-template-rows:repeat(3,1fr);gap:18px;flex:1;min-height:0}
+.tile{position:relative;overflow:hidden;text-align:left;border-radius:28px;border:1px solid color-mix(in srgb,var(--c) 42%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 16%,transparent),#ffffff03);padding:22px 28px;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;transition:translate .25s cubic-bezier(.16,.8,.2,1),border-color .25s,background .25s;color:var(--ink)}
+.tile:hover{translate:0 -5px;border-color:var(--c);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 26%,transparent),#ffffff05)}
+.tile h3{font-size:27px}
+.tile p{font-size:18px;color:var(--soft);line-height:1.35}
+.tile .tag{position:absolute;top:18px;right:20px;font-size:15px;font-weight:700;padding:5px 13px;border-radius:99px;background:#ffffff14;color:var(--soft)}
+.tile .ic{position:absolute;top:18px;left:24px;width:56px;height:56px;color:var(--c)}
+.tile.big{grid-row:1/4;--c:var(--fire);padding:34px 38px}
+.tile.big h3{font-size:50px;line-height:1.05;margin-bottom:8px}
+.tile.big p{font-size:21px}
+.tile.big .go{display:inline-flex;align-items:center;gap:12px;margin-top:16px;align-self:flex-start;font:800 21px Manrope,sans-serif;padding:14px 26px;border-radius:99px;background:var(--fire);color:#1b0a03}
+.tile.big svg.art{position:absolute;left:50%;top:6px;width:310px;height:248px;margin-left:-155px}
+.tile.big .tag{top:24px;right:26px}
+body[data-mode=hub] #bp,body[data-mode=hub] #bn,body[data-mode=hub] #cnt,body[data-mode=hub] #bpl,body[data-mode=hub] #bh{display:none}
+body[data-n="1"] #bp,body[data-n="1"] #bn,body[data-n="1"] #cnt{display:none}
+</style>
+<style>
+#ctl{display:none!important}
+#guide{position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;background:#02040acc;backdrop-filter:blur(8px);cursor:pointer}
+#guide.open{display:flex}
+#guide .gc{width:min(940px,92vw);border-radius:30px;padding:38px 46px;background:#0a1020;border:1px solid #ff6b3d66;box-shadow:0 40px 120px #000;font:22px/1.45 Manrope,system-ui,sans-serif}
+#guide h3{font:800 34px Unbounded,Montserrat,Arial,sans-serif;margin:0 0 18px}
+#guide ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+#guide li{display:flex;gap:16px;align-items:baseline}
+#guide kbd{font:700 18px "JetBrains Mono",monospace;padding:3px 12px;border-radius:9px;background:#ffffff14;border:1px solid var(--line);color:var(--gold);white-space:nowrap}
+#guide .go{margin-top:24px;color:var(--dim);font-size:19px}
+.mem{border:0;color:var(--ink);font-family:inherit;font-weight:600;cursor:pointer;font-size:20px!important;transition:background .2s}
+.mem:hover{background:#ffffff2a}
+.mem.asked{opacity:.45}
+.mem.hl{background:var(--gold);color:#1b1203}
+.pickrow{display:flex;gap:10px;align-items:center}
+.lvt{display:flex;gap:12px;flex-wrap:wrap}
+.lvt .b{font-size:22px;padding:12px 28px}
+.lvt .b.on{background:var(--ink);color:var(--bg)}
+.lvm{display:grid;grid-template-columns:330px 1fr;gap:28px;height:580px}
+.lvp>*{flex-shrink:0}
+.lvp.rv .lq{font-size:20px;line-height:1.35}
+.lvp .lq.long{font-size:22px;line-height:1.35}
+.lvn{display:grid;gap:10px;align-content:start}
+.lvn button{text-align:left;padding:13px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card);font-size:21px;line-height:1.25;cursor:pointer;color:var(--ink)}
+.lvn button.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,transparent)}
+.lvn small{display:block;color:var(--dim);font-size:16px}
+.lvp{border-radius:26px;padding:28px 36px;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 12%,transparent),#ffffff03);display:flex;flex-direction:column;gap:14px;overflow:auto}
+.lvp h3{font-size:30px;color:var(--c)}
+.lvp .lq{font:600 25px/1.4 Manrope,sans-serif;white-space:pre-line}
+.lvp .la{font-size:24px;line-height:1.4;color:var(--lime);display:none;white-space:pre-line}
+.lvp .la.show{display:block;animation:rise .6s both}
+.lvp .awd{display:none;gap:10px;flex-wrap:wrap}
+.lvp .awd.show{display:flex}
+.df{display:grid;grid-template-columns:1fr 520px;gap:50px;align-items:center}
+.df h2{font-size:64px;line-height:1.12}
+.df h2 em{font-style:normal;background:linear-gradient(95deg,var(--fire),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.cs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cs .c{border-radius:26px;padding:26px 28px;background:linear-gradient(170deg,color-mix(in srgb,var(--c) 14%,transparent),#ffffff03);border:1px solid color-mix(in srgb,var(--c) 40%,transparent);display:flex;flex-direction:column;gap:12px;color:var(--c);min-height:480px}
+.cs svg{height:170px;width:100%}
+.cs h3{font-size:27px;color:var(--ink)}
+.cs .fl{font:800 30px/1.15 Unbounded,Montserrat,Arial,sans-serif}
+.cs p{font-size:24px;color:var(--soft)}
+.v1{display:grid;grid-template-columns:400px 1fr;gap:70px;align-items:center;height:700px}
+.v1 video{height:700px;width:394px;border-radius:26px;background:#000;border:1px solid var(--line)}
+.v1 .miss{display:none;height:700px;width:394px;border-radius:26px;border:1px dashed var(--line);align-items:center;justify-content:center;text-align:center;padding:30px;font-size:22px;color:var(--dim)}
+.v1 ol{margin:0;padding-left:30px;font-size:26px;display:grid;gap:10px;color:var(--soft)}
+</style>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="prog"></div>
+<div id="rot">Телефонды көлденең бұрыңыз ↻</div>
+
+<main id="stage">
+
+<!-- ============ МӘЗІР ============ -->
+<section class="slide hub" data-id="hub" data-label="Мәзір">
+<div class="top">
+<div><p class="k" data-a>Ашық сабақ · Физика · 9-сынып · § 18</p>
+<h1 data-a style="--d:1">Дененің салмағы.<br><em>Салмақсыздық</em></h1></div>
+<p class="hint" data-a style="--d:2"><kbd>→</kbd> сабақты бастау<br><kbd>M</kbd> мәзір · <kbd>P</kbd> жоспар · <kbd>F</kbd> толық экран</p>
+</div>
+<div class="hgrid">
+<button class="tile big" data-m="lesson" data-a style="--d:2">
+<svg class="art" viewBox="0 0 600 480" aria-hidden="true"><defs><radialGradient id="hea" cx="34%" cy="30%" r="78%"><stop offset="0" stop-color="#66b6ff"/><stop offset=".42" stop-color="#1d58bd"/><stop offset="1" stop-color="#050f2b"/></radialGradient></defs><circle cx="300" cy="250" r="200" fill="none" stroke="#7fd8ff" stroke-opacity=".25" stroke-width="14"/><circle cx="300" cy="250" r="185" fill="url(#hea)"/><circle cx="300" cy="250" r="230" fill="none" stroke="#ffffff30" stroke-width="1.5" stroke-dasharray="2 10"/><g class="spin2"><g transform="translate(300 20)"><rect x="-44" y="-10" width="26" height="20" fill="#3d7bd9" stroke="#9fd0ff"/><rect x="18" y="-10" width="26" height="20" fill="#3d7bd9" stroke="#9fd0ff"/><rect x="-16" y="-7" width="32" height="14" rx="4" fill="#eef2ff"/></g></g></svg>
+<span class="tag">40 минут</span>
+<h3>Сабақты бастау</h3>
+<p>Толық ашық сабақ: 5 бөлім, 20 бет. Бейне, симулятор, тапсырмалар мен ойындар өз орнымен тұр.</p>
+<span class="go">Бастау →</span>
+</button>
+<button class="tile" data-m="video" style="--c:var(--ice);--d:3" data-a>
+<svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><rect x="5" y="9" width="46" height="38" rx="9"/><path d="M23 19l15 9-15 9z" fill="currentColor"/></svg>
+<span class="tag">46 сек</span><h3>Бейне-сабақ</h3><p>Анимация: лифт, күштер, орбита, 6 тарау</p></button>
+<button class="tile" data-m="games" style="--c:var(--lime);--d:4" data-a>
+<svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="15" width="48" height="28" rx="14"/><path d="M17 24v10M12 29h10"/><circle cx="37" cy="26" r="2.5" fill="currentColor"/><circle cx="43" cy="32" r="2.5" fill="currentColor"/></svg>
+<span class="tag">3 бөлім</span><h3>Тапсырмалар</h3><p>Жеке, жұптық, топтық тапсырмалар және ойындар</p></button>
+<button class="tile" data-m="lab" style="--c:var(--gold);--d:5" data-a>
+<svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M21 6h14M24 6v16L9 46a4 4 0 003.5 6h31a4 4 0 003.5-6L32 22V6"/><path d="M16 38h24"/></svg>
+<span class="tag">Зертхана</span><h3>Лифт симуляторы</h3><p>Үдеуді өзгертіп, салмақты өзің шығар</p></button>
+<button class="tile" data-m="teams" style="--c:var(--fire);--d:6" data-a>
+<svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="20" cy="19" r="8"/><circle cx="40" cy="22" r="6"/><path d="M5 47c1-9 7-14 15-14s14 5 15 14M38 34c8 0 12 5 13 12"/></svg>
+<span class="tag">22 оқушы</span><h3>Үй жұмысы</h3><p>Топқа бөлу және үй жұмысын сұрау</p></button>
+<button class="tile" data-m="formulas" style="--c:var(--ice);--d:7" data-a>
+<svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M46 9H14l17 19L14 47h32"/></svg>
+<span class="tag">4 формула</span><h3>Формулалар</h3><p>Бүкіл тақырып бір бетте</p></button>
+<button class="tile" data-m="poll" style="--c:var(--gold);--d:8" data-a>
+<svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M10 46V30M22 46V14M34 46V24M46 46V36"/></svg>
+<span class="tag">Дауыс беру</span><h3>Пікір сұрау</h3><p>Басты сұрақ пен сабақ соңындағы пікір</p></button>
+</div>
+</section>
+
+<!-- ============ МҰҚАБА ============ -->
+<section class="slide cover" data-id="cover" data-label="Мұқаба" data-sec>
+<style>
+.cover{padding-right:700px}
+.cover h1{font-size:100px;letter-spacing:-.025em}
+.cover h1 em{font-style:normal;background:linear-gradient(95deg,var(--fire),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.orb{position:absolute;right:-90px;top:50%;width:820px;height:820px;margin-top:-410px}
+.spin{transform-origin:410px 410px;animation:spin 46s linear infinite}
+.spin2{transform-origin:300px 250px;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.meta{display:flex;gap:12px;flex-wrap:wrap}
+.pill{font-size:18px;padding:8px 18px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
+</style>
+<svg class="orb" viewBox="0 0 820 820" aria-hidden="true">
+<defs>
+<radialGradient id="ea" cx="34%" cy="30%" r="78%"><stop offset="0" stop-color="#66b6ff"/><stop offset=".42" stop-color="#1d58bd"/><stop offset="1" stop-color="#050f2b"/></radialGradient>
+<radialGradient id="glow" r="50%"><stop offset=".66" stop-color="#7fd8ff00"/><stop offset=".74" stop-color="#7fd8ff50"/><stop offset="1" stop-color="#7fd8ff00"/></radialGradient>
+<linearGradient id="shade" x1="0" x2="1" y1="0" y2="1"><stop offset=".35" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></linearGradient>
+</defs>
+<circle cx="410" cy="410" r="320" fill="url(#glow)"/>
+<circle cx="410" cy="410" r="235" fill="url(#ea)"/>
+<path d="M250 330c40-34 96-22 124 8s74 12 96-22M290 470c52 14 84 52 146 30s72-42 124-18M330 260c30-10 60 0 80 20" fill="none" stroke="#a8e4ff" stroke-opacity=".22" stroke-width="12" stroke-linecap="round"/>
+<circle cx="410" cy="410" r="235" fill="url(#shade)"/>
+<circle cx="410" cy="410" r="340" fill="none" stroke="#ffffff30" stroke-width="1.5" stroke-dasharray="2 11"/>
+<g class="spin"><g transform="translate(410 70)">
+<rect x="-50" y="-11" width="30" height="22" fill="#3d7bd9" stroke="#9fd0ff"/><rect x="20" y="-11" width="30" height="22" fill="#3d7bd9" stroke="#9fd0ff"/><rect x="-18" y="-7" width="36" height="14" rx="4" fill="#eef2ff"/><circle r="3.5" fill="#f6c453"/>
+</g></g>
+</svg>
+<p class="k" data-a>Ашық сабақ · Миссия: Байқоңыр</p>
+<h1 data-a style="--d:1">Дененің салмағы.<br><em>Салмақсыздық</em></h1>
+<p class="lead" data-a style="--d:2">Неге ғарышкерлер қалқып жүреді, ал лифт тоқтар сәтте денең жеңілдейді?</p>
+<div class="meta" data-a style="--d:3"><span class="pill">Физика</span><span class="pill">9-сынып</span><span class="pill">§ 18</span><span class="pill">40 минут</span></div>
+</section>
+
+<!-- ============ 1-БӨЛІМ ============ -->
+<section class="slide" data-id="t1" data-label="1-бөлім · Миссияға дайындық" data-sec>
+<style>
+.tc{display:grid;grid-template-columns:560px 1fr;align-items:center;gap:56px}
+.tc .n{font:800 400px/.8 Unbounded,Montserrat,Arial,sans-serif;color:transparent;-webkit-text-stroke:2px var(--fire);letter-spacing:-.05em;position:relative}
+.tc .n::after{content:attr(data-n);position:absolute;inset:0;color:transparent;background:linear-gradient(100deg,transparent 35%,#ff6b3dd9 50%,transparent 65%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;animation:sheen 4s ease-in-out infinite}
+@keyframes sheen{from{background-position:130% 0}to{background-position:-130% 0}}
+.tc h2{font-size:70px;margin:10px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0;padding:0;list-style:none}
+.chips li{font-size:22px;padding:10px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--soft)}
+.chips b{color:var(--ink)}
+</style>
+<div class="tc"><div class="n" data-n="01" data-a>01</div><div>
+<p class="k" data-a style="--d:1">1-бөлім · 4 минут</p>
+<h2 data-a style="--d:2">Миссияға дайындық</h2>
+<p class="lead" data-a style="--d:3">Экипаждарға бөлінеміз және сабақтың басты сұрағын қоямыз.</p>
+<ul class="chips" data-a style="--d:4"><li><b>Әдіс:</b> үй жұмысын сұрау, кездейсоқ топтастыру, проблемалық сұрақ</li><li><b>Мақсат:</b> қызығушылық ояту</li></ul>
+</div></div>
+</section>
+
+<section class="slide" data-id="groups" data-label="Топқа бөлу">
+<style>
+.grp{display:grid;grid-template-columns:400px 1fr;gap:40px;height:560px}
+.gl{display:flex;flex-direction:column;gap:14px}
+.gl textarea{flex:1;width:100%;background:#ffffff08;border:1px solid var(--line);border-radius:18px;color:var(--ink);font:18px/1.5 Manrope,sans-serif;padding:14px 18px;resize:none}
+.tct{display:flex;gap:8px;align-items:center}
+.tct .b{min-width:56px}.tct .b.on{background:var(--ink);color:var(--bg)}
+.teams{display:grid;gap:18px;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));align-content:stretch}
+.team{border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--tc) 20%,transparent),#ffffff04);border:1px solid color-mix(in srgb,var(--tc) 55%,transparent)}
+.team h3{font-size:26px;color:var(--tc)}
+.team .ms{flex:1}
+.mem{display:inline-block;margin:0 6px 8px 0;padding:6px 12px;border-radius:10px;background:#ffffff14;font-size:20px;animation:pop .55s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(-40px) scale(.5)}}
+</style>
+<p class="k" data-a>Экипаждар</p>
+<h2 data-a style="--d:1">Топқа бөлу</h2>
+<div class="grp" data-a style="--d:2">
+<div class="gl">
+<label for="names" class="small">Оқушылар тізімі (әр жолға бір есім). Оқушының атын бассаңыз, үй жұмысы сұрағы шығады.</label>
+<textarea id="names" spellcheck="false"></textarea>
+<div class="tct" id="tcount"><span class="small" style="margin-right:6px">Топ саны</span><button class="b" data-v="2">2</button><button class="b" data-v="3">3</button><button class="b" data-v="4">4</button></div>
+<button class="b p" id="split">Топқа бөлу</button>
+<button class="b" id="pick">Үй жұмысын сұрау: кездейсоқ оқушы</button>
+<p class="small" id="hwc"></p>
+</div>
+<div class="teams" id="teams"></div>
+</div>
+<div class="modal" id="hwm" role="dialog" aria-modal="true"><p class="k" id="hwk"></p><p class="mq" id="hwq"></p><button class="b" id="hws" style="align-self:start">Жауабын көрсету</button><p class="ma" id="hwa" style="font-size:32px;font-family:Manrope,sans-serif"></p><div class="award"><button class="b p" id="hwn">Келесі оқушы</button><button class="b" id="hwx">Жабу</button></div></div>
+</section>
+
+<section class="slide" data-id="hook" data-label="Басты сұрақ">
+<style>
+.hook{display:grid;grid-template-columns:1fr 400px;gap:60px;align-items:center}
+.hook h2{font-size:52px;line-height:1.12}
+.vote{display:grid;gap:12px;margin:30px 0 16px}
+.opt{display:flex;align-items:center;gap:18px;padding:14px 22px;border-radius:18px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:24px;text-align:left;width:100%}
+.opt:hover{background:#ffffff12}
+.opt .tx{width:360px}
+.opt .bar{flex:1;height:10px;border-radius:9px;background:#ffffff10;overflow:hidden}
+.opt .bar i{display:block;height:100%;width:0;background:var(--ice);border-radius:9px;transition:width .45s cubic-bezier(.16,.8,.2,1)}
+.opt b{min-width:2ch;text-align:right;font-variant-numeric:tabular-nums}
+.bob{width:400px;height:330px;color:var(--fire);animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-22px)}}
+</style>
+<div class="hook">
+<div>
+<p class="k" data-a>Басты сұрақ</p>
+<h2 data-a style="--d:1">Лифт жоғары көтеріліп келіп тоқтарда неге денең жеңілдегендей болады?</h2>
+<div class="vote" id="vote" data-a style="--d:2">
+<button class="opt" data-i="0"><span class="tx">Салмақ азаяды</span><span class="bar"><i></i></span><b>0</b></button>
+<button class="opt" data-i="1"><span class="tx">Масса азаяды</span><span class="bar"><i></i></span><b>0</b></button>
+<button class="opt" data-i="2"><span class="tx">Ештеңе өзгермейді, тек сезім</span><span class="bar"><i></i></span><b>0</b></button>
+</div>
+<p class="small" data-a style="--d:3">Қол көтергендер санын батырмамен белгілеңіз (қате басылса, тінтуірдің оң жақ батырмасымен азайтыңыз). Жауабын 2-бөлімдегі бейнеден табамыз.</p>
+</div>
+<svg class="bob ico" data-t="up" viewBox="0 0 200 112" data-a style="--d:2" aria-hidden="true"></svg>
+</div>
+</section>
+
+<!-- ============ 2-БӨЛІМ ============ -->
+<section class="slide" data-id="t2" data-label="2-бөлім · Жаңа тақырып" data-sec>
+<div class="tc"><div class="n" data-n="02" data-a>02</div><div>
+<p class="k" data-a style="--d:1">2-бөлім · 10 минут</p>
+<h2 data-a style="--d:2">Салмақ дегеніміз не?</h2>
+<p class="lead" data-a style="--d:3">Анимациялық бейнеден тірек, күштер және Ньютонның үшінші заңы арқылы салмақтың табиғатын көреміз.</p>
+<ul class="chips" data-a style="--d:4"><li><b>Әдіс:</b> анимациялық инфографика</li><li><b>Мақсат:</b> салмақ пен ауырлық күшін ажырату</li><li><b>Оқулық:</b> § 18</li></ul>
+</div></div>
+</section>
+
+<section class="slide" data-id="def" data-label="Салмақ дегеніміз не?">
+<div class="df"><div>
+<p class="k" data-a>Жаңа тақырып</p>
+<h2 data-a style="--d:1"><em>Салмақ</em> — тірекке немесе аспаға түсетін күш</h2>
+<p class="lead" data-a style="--d:2">Дененің Жерге тартылуы салдарынан тірекке немесе аспаға әсер ететін күш.</p>
+<ul class="chips" data-a style="--d:3"><li><b>P</b> — салмақ</li><li><b>Н</b> — ньютон</li><li>Тірекке түседі, денеге емес</li></ul>
+</div>
+<svg viewBox="0 0 520 520" data-a style="--d:2" aria-label="Тіректегі дене және күштер" font-family="JetBrains Mono,monospace" font-weight="700" font-size="26">
+<rect x="180" y="200" width="160" height="130" rx="14" fill="#15233f" stroke="#7fd8ff88" stroke-width="2.5"/>
+<text x="260" y="276" text-anchor="middle" fill="#8f99b8" font-family="Manrope,sans-serif" font-size="22">дене</text>
+<line x1="90" y1="330" x2="430" y2="330" stroke="#c9d1ea" stroke-width="4"/>
+<rect x="90" y="331" width="340" height="22" fill="url(#hatch2)"/>
+<defs><pattern id="hatch2" width="14" height="22" patternUnits="userSpaceOnUse"><path d="M14 0L0 22" stroke="#c9d1ea66" stroke-width="2"/></pattern></defs>
+<line x1="260" y1="262" x2="260" y2="130" stroke="#c9f27a" stroke-width="6" stroke-linecap="round"/><path d="M260 108l-15 26h30z" fill="#c9f27a"/><text x="282" y="150" fill="#c9f27a">N</text>
+<line x1="300" y1="262" x2="300" y2="318" stroke="#7fd8ff" stroke-width="6" stroke-linecap="round"/><path d="M300 322l-13-24h26z" fill="#7fd8ff"/><text x="318" y="300" fill="#7fd8ff">mg</text>
+<line x1="260" y1="352" x2="260" y2="450" stroke="#ff6b3d" stroke-width="6" stroke-linecap="round"/><path d="M260 474l-15-26h30z" fill="#ff6b3d"/><text x="282" y="440" fill="#ff6b3d">P = N</text>
+<text x="100" y="392" fill="#8f99b8" font-family="Manrope,sans-serif" font-size="20">тірек</text>
+</svg></div>
+</section>
+
+<section class="slide" data-id="video" data-label="Анимациялық бейне" style="padding:46px 70px 100px">
+<style>
+.vid{position:relative;height:720px;border-radius:30px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(80% 95% at 55% 25%,#101c3c,#05070d 75%)}
+.vid>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;left:44px;bottom:96px;width:660px}
+.cap .t{font:800 40px/1.1 Unbounded,Montserrat,Arial,sans-serif;margin-bottom:12px}
+.cap .x{font-size:22px;line-height:1.4;color:#d9def2;text-shadow:0 2px 12px #000}
+.fm{position:absolute;right:40px;top:36px;font-size:38px;padding:14px 24px;border-radius:18px;background:#05070dd9;border:1px solid #ff6b3d66;color:var(--gold);white-space:nowrap}
+.vbar{position:absolute;left:24px;right:24px;bottom:16px;display:flex;gap:12px;align-items:center;padding:8px 12px;border-radius:20px;background:#05070dcc;backdrop-filter:blur(6px)}
+.vch{flex:1;display:flex;gap:10px}
+.vch button{flex:1;display:flex;flex-direction:column;gap:7px;background:none;border:0;padding:4px 0;cursor:pointer;font-size:14px;color:var(--dim);text-align:left}
+.vch button.cur{color:var(--ink)}
+.vch i{display:block;height:4px;border-radius:4px;background:#ffffff22;overflow:hidden}
+.vch i span{display:block;height:100%;width:0;background:var(--fire)}
+.pp{width:50px;height:50px;flex:none;border-radius:50%;background:var(--ink);color:var(--bg);border:0;cursor:pointer;font-size:18px;font-weight:800}
+.pp.g{background:#ffffff14;color:var(--ink)}
+</style>
+<div class="vid" data-a>
+<svg id="scene" viewBox="0 0 1460 720" aria-label="Лифттегі салмақ туралы анимация">
+<defs>
+<linearGradient id="cabg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1b2a54"/><stop offset="1" stop-color="#0a1126"/></linearGradient>
+<radialGradient id="earth" cx=".5" cy=".08" r=".75"><stop offset="0" stop-color="#5aaeff"/><stop offset=".3" stop-color="#1c56b8"/><stop offset="1" stop-color="#04112c"/></radialGradient>
+<pattern id="hatch" width="14" height="18" patternUnits="userSpaceOnUse"><path d="M14 0L0 18" stroke="#c9d1ea66" stroke-width="2"/></pattern>
+</defs>
+<g id="part1">
+ <g id="fbd" transform="translate(0 -36)">
+  <text x="260" y="72" class="sl">Күштер сызбасы</text>
+  <rect x="320" y="160" width="120" height="100" rx="10" fill="#15233f" stroke="#7fd8ff66" stroke-width="2"/>
+  <text x="332" y="182" class="sl" style="font-size:14px">дене</text>
+  <line x1="250" y1="260" x2="510" y2="260" stroke="#c9d1ea" stroke-width="3"/>
+  <rect x="250" y="261" width="260" height="18" fill="url(#hatch)"/>
+  <text x="252" y="300" class="sl" style="font-size:14px">тірек</text>
+  <g id="aN" class="arw" style="color:var(--lime)"><line/><path/><text/></g>
+  <g id="aMg" class="arw" style="color:var(--ice)"><line/><path/><text/></g>
+  <g id="aP" class="arw" style="color:var(--fire)"><line/><path/><text/></g>
+ </g>
+ <g id="lift">
+  <line x1="740" y1="-10" x2="740" y2="730" stroke="#ffffff1f" stroke-width="2"/>
+  <line x1="1020" y1="-10" x2="1020" y2="730" stroke="#ffffff1f" stroke-width="2"/>
+  <g id="floors"></g>
+  <g id="cabT"><line x1="880" y1="-900" x2="880" y2="150" stroke="#9aa6c4" stroke-width="3"/></g>
+  <line x1="880" y1="148" x2="880" y2="182" stroke="#9aa6c4" stroke-width="3"/>
+  <rect x="760" y="180" width="240" height="420" rx="16" fill="url(#cabg)" stroke="#ffffff33" stroke-width="2"/>
+  <rect x="772" y="186" width="216" height="6" rx="3" fill="#7fd8ff" opacity=".55"/>
+  <rect x="778" y="206" width="112" height="50" rx="10" fill="#05070d" stroke="#f6c45366"/>
+  <text id="rd" x="834" y="232" text-anchor="middle" dominant-baseline="middle" class="rd">588 Н</text>
+  <text x="834" y="276" text-anchor="middle" class="sl" style="font-size:14px">таразы көрсеткіші</text>
+  <path id="dir" d="M962 208l14 24h-28z" fill="var(--gold)" opacity="0"/>
+  <line x1="760" y1="578" x2="1000" y2="578" stroke="#ffffff33" stroke-width="2"/>
+  <rect x="830" y="560" width="100" height="18" rx="6" fill="#2a3658" stroke="#ffffff40"/>
+  <g id="per" fill="#e3ecff" stroke="#e3ecff" stroke-linecap="round">
+   <circle cx="880" cy="382" r="24" stroke="none"/>
+   <rect x="856" y="412" width="48" height="96" rx="20" stroke="none"/>
+   <path d="M870 506L868 558M890 506L892 558" stroke-width="12" fill="none"/>
+   <path d="M860 432L848 490M900 432L912 490" stroke-width="10" fill="none"/>
+  </g>
+  <g id="aA" class="arw" data-side="l" style="color:var(--gold)"><line/><path/><text text-anchor="end"/></g>
+ </g>
+ <g id="gr">
+  <text x="1160" y="176" class="sl">Таразы көрсеткіші, Н</text>
+  <line x1="1160" y1="196" x2="1160" y2="420" stroke="#ffffff33" stroke-width="2"/>
+  <line x1="1160" y1="420" x2="1428" y2="420" stroke="#ffffff33" stroke-width="2"/>
+  <line x1="1160" y1="258.3" x2="1428" y2="258.3" stroke="#7fd8ff55" stroke-dasharray="6 6"/>
+  <text x="1150" y="263" text-anchor="end" class="sl" style="fill:var(--ice)">mg</text>
+  <text x="1150" y="425" text-anchor="end" class="sl">0</text>
+  <text x="1428" y="444" text-anchor="end" class="sl">уақыт</text>
+  <polyline id="gpl" fill="none" stroke="var(--fire)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle id="gdot" r="7" fill="var(--fire)"/>
+ </g>
+</g>
+<g id="space" opacity="0">
+ <circle cx="1060" cy="1260" r="718" fill="none" stroke="#7fd8ff" stroke-opacity=".25" stroke-width="26"/>
+ <circle cx="1060" cy="1260" r="700" fill="url(#earth)"/>
+ <circle cx="1060" cy="1260" r="880" fill="none" stroke="#ffffff38" stroke-width="2" stroke-dasharray="3 12"/>
+ <text x="1060" y="610" text-anchor="middle" class="sl" style="fill:#cfe6ff">Жер</text>
+ <g id="aG" class="arw" style="color:var(--ice)"><line/><path/><text/></g>
+ <g id="aV" class="arw" style="color:var(--lime)"><line/><path/><text/></g>
+ <g id="iss"><rect x="-74" y="-16" width="44" height="32" fill="#3d7bd9" stroke="#9fd0ff"/><rect x="30" y="-16" width="44" height="32" fill="#3d7bd9" stroke="#9fd0ff"/><rect x="-24" y="-10" width="48" height="20" rx="5" fill="#eef2ff"/><circle r="4" fill="#f6c453"/></g>
+ <text id="issl" class="sl" style="fill:var(--ink);font-weight:800">ХҒС</text>
+</g>
+</svg>
+<div class="fm f" id="vfm"></div>
+<div class="cap"><p class="t" id="vt"></p><p class="x" id="vx"></p></div>
+<div class="vbar"><button class="pp" id="vpp" aria-label="Ойнату немесе тоқтату">▶</button><div class="vch" id="vch"></div><button class="pp g" id="vre" aria-label="Басынан қайта">↺</button></div>
+</div>
+</section>
+
+<section class="slide" data-id="compare" data-label="Ауырлық күші мен салмақ">
+<style>
+.def{font-size:31px;line-height:1.35;border-left:4px solid var(--fire);padding-left:26px;max-width:1240px}
+.def b{color:var(--gold)}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.cc{border-radius:26px;padding:30px 36px;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 12%,transparent),#ffffff03)}
+.cc h3{font-size:32px;color:var(--c)}
+.cc .bf{font-size:50px;margin:6px 0 18px}
+.cc dl{display:grid;grid-template-columns:270px 1fr;gap:10px 16px;margin:0;font-size:24px}
+.cc dt{color:var(--dim)}.cc dd{margin:0}
+</style>
+<p class="k" data-a>Есте сақта</p>
+<p class="def" data-a style="--d:1"><b>Дененің салмағы</b> — дененің Жерге тартылуы салдарынан тірекке немесе аспаға әсер ететін күш.</p>
+<div class="cmp">
+<div class="cc" data-a style="--d:2;--c:var(--ice)"><h3>Ауырлық күші</h3><p class="bf f">F = mg</p>
+<dl><dt>Қайда түсіріледі</dt><dd>Денеге</dd><dt>Табиғаты</dt><dd>Гравитациялық</dd><dt>Нөлге тең бола ма</dt><dd>Жер маңында — жоқ</dd><dt>Өлшем бірлігі</dt><dd>Ньютон (Н)</dd></dl></div>
+<div class="cc" data-a style="--d:3;--c:var(--fire)"><h3>Салмақ</h3><p class="bf f">P = N</p>
+<dl><dt>Қайда түсіріледі</dt><dd>Тірекке немесе аспаға</dd><dt>Табиғаты</dt><dd>Электромагниттік (серпімділік)</dd><dt>Нөлге тең бола ма</dt><dd>Иә, еркін құлағанда</dd><dt>Өлшем бірлігі</dt><dd>Ньютон (Н)</dd></dl></div>
+</div>
+<p class="small" data-a style="--d:4">Масса (кг) — дененің өзіне тән шама: ол лифтте де, ғарышта да өзгермейді. Ал салмақ қозғалысқа байланысты өзгереді.</p>
+</section>
+
+<section class="slide" data-id="cases" data-label="Үш жағдай">
+<p class="k" data-a>Лифтте не сезіледі?</p><h2 data-a style="--d:1">Үш жағдай, үш сезім</h2>
+<div class="cs">
+<div class="c" data-a style="--d:2;--c:var(--fire)"><svg class="ico" data-t="up" viewBox="0 0 200 112" aria-hidden="true"></svg><h3>Үдеу жоғары</h3><p class="fl">Артық жүктеме</p><p>Еденге басылып, ауырлап кеткендей. Лифт орнынан жылжығанда, зымыран ұшқанда.</p></div>
+<div class="c" data-a style="--d:3;--c:var(--ice)"><svg class="ico" data-t="down" viewBox="0 0 200 112" aria-hidden="true"></svg><h3>Үдеу төмен</h3><p class="fl">Жеңілдеу</p><p>Денең жеңілдегендей. Лифт төмен жүре бастағанда немесе жоғарыға келіп тоқтағанда.</p></div>
+<div class="c" data-a style="--d:4;--c:var(--lime)"><svg class="ico" data-t="free" viewBox="0 0 200 112" aria-hidden="true"></svg><h3>Еркін құлау</h3><p class="fl">Салмақсыздық</p><p>Қалқып тұрғандай. Орбитадағы ғарышкерлер, трос үзілген лифт (ойша).</p></div>
+</div>
+</section>
+
+<section class="slide" data-id="vid1" data-label="Бейне: лифттегі таразы">
+<div class="v1"><div><video id="v1" src="video1.mp4" controls playsinline preload="metadata"></video><div class="miss" id="v1m">video1.mp4 файлын index.html жанына салыңыз</div></div>
+<div>
+<p class="k" data-a>Бейне</p><h2 data-a style="--d:1">Лифттегі таразы</h2>
+<p class="lead" data-a style="--d:2" style="margin:12px 0">Бейнені көріп, ойланыңдар:</p>
+<ol data-a style="--d:3"><li>Лифт қай бағытта үдеп барады?</li><li>Таразы қандай мән көрсетуі керек, егер m = 60 кг, a = 2 м/с², P = m(g + a)?</li></ol>
+<button class="b" data-rev style="margin-top:18px">Жауабын көрсету</button>
+<p class="ans">P = 60 · (10 + 2) = 720 Н (g = 10 м/с²), яғни таразы шамамен 72 кг көрсетеді: салмақ артады.</p>
+</div></div>
+</section>
+
+<!-- ============ 3-БӨЛІМ ============ -->
+<section class="slide" data-id="t3" data-label="3-бөлім · Зерттеу" data-sec>
+<div class="tc"><div class="n" data-n="03" data-a>03</div><div>
+<p class="k" data-a style="--d:1">3-бөлім · 9 минут</p>
+<h2 data-a style="--d:2">Лифттегі зерттеу</h2>
+<p class="lead" data-a style="--d:3">Үдеуді өзгертіп, таразы көрсеткішін алдын ала болжаймыз, сосын нақты тәжірибемен тексереміз.</p>
+<ul class="chips" data-a style="--d:4"><li><b>Әдіс:</b> интерактивті модель, тәжірибе</li><li><b>Мақсат:</b> P = m(g ± a) өзі шығару</li></ul>
+</div></div>
+</section>
+
+<section class="slide" data-id="sim" data-label="Лифт симуляторы">
+<style>
+.sim{display:grid;grid-template-columns:480px 1fr;gap:56px;align-items:center;height:600px}
+.sim>svg{width:100%;height:100%}
+.ctrl{display:grid;gap:20px}
+.pre{display:flex;flex-wrap:wrap;gap:10px}
+.pre .b{font-size:18px;padding:11px 18px}
+.rng label{display:flex;justify-content:space-between;font-size:21px;color:var(--soft);margin-bottom:4px}
+.rng output{font-weight:800;color:var(--ink)}
+.ctrl input[type=range]{width:100%;accent-color:var(--fire);height:34px;margin:0}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{border-radius:20px;padding:18px 24px;background:var(--card);border:1px solid var(--line)}
+.box .v{font:800 46px/1.05 Unbounded,Montserrat,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.box .l{font-size:17px;color:var(--dim);margin-top:6px}
+.eq{font-size:27px;color:var(--gold)}
+.state{font:800 26px Unbounded,Montserrat,Arial,sans-serif}
+</style>
+<p class="k" data-a>Зерттеу</p><h2 data-a style="--d:1">Лифт симуляторы</h2>
+<div class="sim" data-a style="--d:2">
+<svg viewBox="0 0 480 600" aria-label="Лифт моделі">
+<defs><linearGradient id="cabg2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1b2a54"/><stop offset="1" stop-color="#0a1126"/></linearGradient></defs>
+<line x1="50" y1="0" x2="50" y2="600" stroke="#ffffff1f" stroke-width="2"/><line x1="410" y1="0" x2="410" y2="600" stroke="#ffffff1f" stroke-width="2"/>
+<line x1="230" y1="0" x2="230" y2="60" stroke="#9aa6c4" stroke-width="3"/>
+<rect x="70" y="60" width="320" height="500" rx="18" fill="url(#cabg2)" stroke="#ffffff33" stroke-width="2"/>
+<rect x="82" y="66" width="296" height="6" rx="3" fill="#7fd8ff" opacity=".55"/>
+<rect x="92" y="92" width="160" height="62" rx="12" fill="#05070d" stroke="#f6c45366"/>
+<text id="sRd" x="172" y="124" text-anchor="middle" dominant-baseline="middle" class="rd">588 Н</text>
+<line x1="70" y1="538" x2="390" y2="538" stroke="#ffffff33" stroke-width="2"/>
+<rect x="175" y="518" width="110" height="20" rx="6" fill="#2a3658" stroke="#ffffff40"/>
+<g id="sPer" fill="#e3ecff" stroke="#e3ecff" stroke-linecap="round" style="transition:transform .35s cubic-bezier(.16,.8,.2,1)">
+<circle cx="230" cy="320" r="28" stroke="none"/>
+<rect x="202" y="355" width="56" height="112" rx="24" stroke="none"/>
+<path d="M218 465L216 516M242 465L244 516" stroke-width="14" fill="none"/>
+<path d="M205 378L190 448M255 378L270 448" stroke-width="12" fill="none"/>
+</g>
+<g id="sA" class="arw" style="color:var(--gold)"><line/><path/><text/></g>
+</svg>
+<div class="ctrl">
+<div class="pre" id="pre"><button class="b" data-v="0">Тыныштық</button><button class="b" data-v="2.5">Жоғары үдеу</button><button class="b" data-v="-2.5">Тоқтар сәт</button><button class="b" data-v="-9.8">Трос үзілді</button><button class="b" data-v="29.4">Зымыран ұшуы</button></div>
+<div class="rng"><label for="sa">Лифт үдеуі, a <output id="oa">0,0 м/с²</output></label><input type="range" id="sa" min="-9.8" max="30" step="0.1" value="0"><p class="small">← төмен бағытталған · жоғары бағытталған →</p></div>
+<div class="rng"><label for="sm">Адамның массасы, m <output id="om">60 кг</output></label><input type="range" id="sm" min="30" max="100" step="1" value="60"></div>
+<p class="eq f" id="seq"></p>
+<div class="res"><div class="box"><div class="v" id="sP">588 Н</div><div class="l">Салмақ, P</div></div><div class="box"><div class="v" id="sK">60,0 кг</div><div class="l">Таразы «кг» ретінде көрсетеді</div></div></div>
+<p class="state" id="sst"></p>
+</div>
+</div>
+</section>
+
+<section class="slide" data-id="exp" data-label="Нақты тәжірибе">
+<style>
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.ec{border-radius:26px;padding:26px 34px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;min-height:470px}
+.ec h3{font-size:30px}
+.ec ol{margin:0;padding-left:28px;font-size:24px;display:grid;gap:6px;color:var(--soft)}
+.q{font-size:23px;font-weight:800;color:var(--gold)}
+.ec .b{align-self:start}
+.ans{font-size:24px;border-radius:16px;padding:14px 18px;background:#c9f27a14;border:1px solid #c9f27a55;display:none}
+.ans.show{display:block;animation:rise .7s both}
+</style>
+<p class="k" data-a>Нақты тәжірибе</p><h2 data-a style="--d:1">Салмақсыздықты сыныпта көреміз</h2>
+<div class="exp">
+<div class="ec" data-a style="--d:2"><h3>Тесік бөтелке</h3>
+<ol><li>Пластик бөтелкенің бүйірінен төменірек екі тесік тесеміз.</li><li>Су құямыз — су тесіктен ағады.</li><li>Бөтелкені легеннің үстінде жоғарыдан еркін жібереміз.</li></ol>
+<p class="q">Құлап бара жатқанда су аға ма?</p><button class="b" data-rev>Жауабын көрсету</button>
+<p class="ans">Жоқ! Бөтелке мен су бірге g үдеуімен құлайды, су қабырғаға қысым түсірмейді — салмақсыз. Телефонның баяу түсірілім (slow-motion) режимінде анық көрінеді.</p></div>
+<div class="ec" data-a style="--d:3"><h3>Телефон-акселерометр</h3>
+<ol><li>Телефонға тегін phyphox қосымшасын орнатамыз.</li><li>«Acceleration (with g)» тәжірибесін ашамыз: тыныштықта ≈ 9,8 м/с².</li><li>Телефонды 30–40 см биіктіктен жұмсақ жастыққа түсіреміз.</li></ol>
+<p class="q">Құлау сәтінде график не көрсетеді?</p><button class="b" data-rev>Жауабын көрсету</button>
+<p class="ans">Мән 0-ге жуық түседі: құлау кезінде телефон салмақсыз. Лифтте жазсаңыз, қозғалыс басында мән 9,8-ден артады, ал тоқтарда кемиді.</p></div>
+</div>
+<div style="display:flex;gap:24px;align-items:center;--d:4" data-a><p class="small">Қауіпсіздік: телефонды тек жұмсақ бетке және аз биіктіктен түсіріңіз.</p><button class="b" id="evbtn" hidden>▶ Тәжірибе бейнесі</button></div>
+<div class="modal" id="vmodal" role="dialog" aria-modal="true" style="padding:24px;align-items:center;justify-content:center"><video id="evid" controls preload="metadata" playsinline style="max-width:100%;max-height:100%;border-radius:18px"></video></div>
+</section>
+
+<!-- ============ 4-БӨЛІМ ============ -->
+<section class="slide" data-id="t4" data-label="4-бөлім · Ойындар" data-sec>
+<div class="tc"><div class="n" data-n="04" data-a>04</div><div>
+<p class="k" data-a style="--d:1">4-бөлім · 12 минут</p>
+<h2 data-a style="--d:2">Білімді бекітеміз</h2>
+<p class="lead" data-a style="--d:3">Жеке, жұптық және топтық тапсырмалар, сосын екі ойын: ЖИ қатесін табамыз және ұпай үшін жарысамыз.</p>
+<ul class="chips" data-a style="--d:4"><li><b>Әдіс:</b> деңгейлі тапсырмалар, геймификация, сыни ойлау</li><li><b>Бағалау:</b> командалық ұпай</li></ul>
+</div></div>
+</section>
+
+<section class="slide" data-id="levels" data-label="Деңгейлі тапсырмалар">
+<p class="k" data-a>Тапсырмалар</p><h2 data-a style="--d:1">Үш деңгей</h2>
+<div class="lvt" id="lvt" data-a style="--d:2"><button class="b" data-l="solo">Жеке</button><button class="b" data-l="duo">Жұптық</button><button class="b" data-l="group">Топтық</button></div>
+<div class="lvm" data-a style="--d:3"><div class="lvn" id="lvn"></div><div class="lvp" id="lvp"></div></div>
+</section>
+
+<section class="slide" data-id="aierr" data-label="Ойын: ЖИ-дің қатесін тап">
+<style>
+.ai{display:grid;grid-template-columns:1fr 360px;gap:36px;align-items:start}
+.lines{display:grid;gap:9px}
+.ln{display:block;width:100%;text-align:left;font-size:24px;line-height:1.3;padding:10px 20px;border-radius:15px;border:1px solid var(--line);background:var(--card);cursor:pointer;transition:background .2s,border-color .2s}
+.ln:hover{background:#ffffff10}
+.ln.sel{border-color:var(--fire);background:#ff6b3d1f}
+.ln.bad{border-color:#ff5c5c;background:#ff5c5c1f}
+.ln.ok{border-color:#c9f27a88;background:#c9f27a12}
+.ln .why{display:block;font-size:18px;color:var(--gold);margin-top:4px}
+.aiside{border-radius:24px;padding:26px;background:linear-gradient(160deg,#7fd8ff1c,#ffffff04);border:1px solid #7fd8ff44;display:grid;gap:16px}
+.aiside p{font-size:21px}
+.score{font:800 40px/1.15 Unbounded,Montserrat,Arial,sans-serif}
+</style>
+<p class="k" data-a>Ойын 1</p><h2 data-a style="--d:1">ЖИ-дің қатесін тап</h2>
+<div class="ai">
+<div class="lines" id="ailines" data-a style="--d:2"></div>
+<div class="aiside" data-a style="--d:3"><p>ЖИ-ассистент тақырыпты түсіндірді, бірақ <b>4 қате</b> жіберді. Экипаждар ақылдасып, қате сөйлемдерді белгілейді.</p><div class="score" id="aisc">0 / 4</div><button class="b p" id="aichk">Тексеру</button><button class="b" id="airst">Қайта бастау</button></div>
+</div>
+</section>
+
+<section class="slide" data-id="battle" data-label="Ойын: Командалық жарыс">
+<style>
+.sb{display:flex;gap:14px}
+.sbt{flex:1;display:flex;align-items:center;gap:14px;padding:12px 14px 12px 22px;border-radius:18px;border:1px solid color-mix(in srgb,var(--tc) 60%,transparent);background:color-mix(in srgb,var(--tc) 14%,transparent)}
+.sbt b{font:800 21px Unbounded,Montserrat,Arial,sans-serif;color:var(--tc);flex:1}
+.sbt span{font:800 34px Unbounded,Montserrat,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.sbt button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#ffffff0d;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.qc{height:170px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(160deg,#ffffff12,#ffffff03);cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;padding:20px 26px;text-align:left;transition:transform .2s,border-color .2s}
+.qc:hover{transform:translateY(-4px);border-color:#f6c45388}
+.qc .pt{font:800 52px Unbounded,Montserrat,Arial,sans-serif;color:var(--gold)}
+.qc .tp{font-size:20px;color:var(--soft)}
+.qc.done{opacity:.28}
+.modal{position:absolute;inset:40px 60px 90px;border-radius:30px;background:#070b17;border:1px solid #ff6b3d66;padding:48px 60px;display:none;flex-direction:column;gap:22px;z-index:3;box-shadow:0 40px 120px #000c}
+.modal.open{display:flex;animation:rise .55s both}
+.mq{font:700 38px/1.3 Manrope,sans-serif}
+.ma{font-size:31px;color:var(--lime);display:none}
+.ma.show{display:block;animation:rise .55s both}
+.award{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
+</style>
+<p class="k" data-a>Ойын 2</p><h2 data-a style="--d:1">Командалық жарыс</h2>
+<div class="sb" id="sb" data-a style="--d:2"></div>
+<div class="cards" id="cards" data-a style="--d:3"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><p class="k" id="mpt"></p><p class="mq" id="mq"></p><button class="b" id="mshow" style="align-self:start">Жауабын көрсету</button><p class="ma f" id="ma"></p><div class="award" id="maw"></div></div>
+</section>
+
+<!-- ============ 5-БӨЛІМ ============ -->
+<section class="slide" data-id="t5" data-label="5-бөлім · Қорытынды" data-sec>
+<div class="tc"><div class="n" data-n="05" data-a>05</div><div>
+<p class="k" data-a style="--d:1">5-бөлім · 5 минут</p>
+<h2 data-a style="--d:2">Миссияны аяқтаймыз</h2>
+<p class="lead" data-a style="--d:3">Бүкіл тақырыпты төрт формулаға жинаймыз және әркім өз түсінігін бағалайды.</p>
+<ul class="chips" data-a style="--d:4"><li><b>Әдіс:</b> формулалар картасы, рефлексия</li><li><b>Нәтиже:</b> жеңімпаз экипаж</li></ul>
+</div></div>
+</section>
+
+<section class="slide" data-id="formulas" data-label="Формулалар">
+<style>
+.fg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.fc{border-radius:26px;padding:26px 24px;background:linear-gradient(170deg,color-mix(in srgb,var(--c) 14%,transparent),#ffffff03);border:1px solid color-mix(in srgb,var(--c) 40%,transparent);display:flex;flex-direction:column;gap:14px;min-height:400px;color:var(--c)}
+.fc svg{height:120px;width:100%}
+.fc h3{font-size:22px;color:var(--ink)}
+.fc .ff{font-size:31px}
+.fc p{font-size:22px;color:var(--soft)}
+.nrow{display:flex;gap:28px;align-items:center;font-size:24px;color:var(--soft)}
+.nrow .f{font-size:30px}
+</style>
+<p class="k" data-a>Қорытынды</p><h2 data-a style="--d:1">Бүкіл тақырып — бір бетте</h2>
+<div class="fg">
+<div class="fc" data-a style="--d:2;--c:var(--ink)"><svg class="ico" data-t="rest" viewBox="0 0 200 112" aria-hidden="true"></svg><h3>Тыныштық немесе бірқалыпты қозғалыс</h3><p class="ff f">P = mg</p><p>a = 0, салмақ ауырлық күшіне тең.</p></div>
+<div class="fc" data-a style="--d:3;--c:var(--fire)"><svg class="ico" data-t="up" viewBox="0 0 200 112" aria-hidden="true"></svg><h3>Үдеу жоғары бағытталған</h3><p class="ff f">P = m(g + a)</p><p>Салмақ артады — артық жүктеме.</p></div>
+<div class="fc" data-a style="--d:4;--c:var(--ice)"><svg class="ico" data-t="down" viewBox="0 0 200 112" aria-hidden="true"></svg><h3>Үдеу төмен бағытталған</h3><p class="ff f">P = m(g − a)</p><p>Салмақ кемиді — денең жеңілдейді.</p></div>
+<div class="fc" data-a style="--d:5;--c:var(--lime)"><svg class="ico" data-t="free" viewBox="0 0 200 112" aria-hidden="true"></svg><h3>Еркін құлау, орбита</h3><p class="ff f">a = g ⇒ P = 0</p><p>Салмақсыздық.</p></div>
+</div>
+<div class="nrow" data-a style="--d:6"><span class="f" style="color:var(--gold)">n = P / mg</span><span>— артық жүктеме коэффициенті</span><span class="f" style="color:var(--dim)">[P] = Н</span><span>салмақ — күш, ньютонмен өлшенеді</span></div>
+</section>
+
+<section class="slide" data-id="reflect" data-label="Рефлексия және нәтиже">
+<style>
+.rf{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rb{border-radius:26px;padding:28px;background:linear-gradient(170deg,color-mix(in srgb,var(--c) 14%,transparent),#ffffff03);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:10px;min-height:290px;transition:transform .2s}
+.rb:hover{transform:translateY(-4px)}
+.rb .e{font:800 26px Unbounded,Montserrat,Arial,sans-serif;color:var(--c)}
+.rb .d{font-size:24px;color:var(--soft)}
+.rb .c{font:800 64px Unbounded,Montserrat,Arial,sans-serif;margin-top:auto;font-variant-numeric:tabular-nums}
+.fin{font-size:30px}
+.fin b{font-family:Unbounded,Montserrat,Arial,sans-serif}
+.hw{font-size:24px;color:var(--soft)}
+</style>
+<p class="k" data-a>Рефлексия</p><h2 data-a style="--d:1">Сен бүгін қай күйдесің?</h2>
+<div class="rf" id="rf" data-a style="--d:2">
+<button class="rb" data-i="0" style="--c:var(--lime)"><span class="e">Салмақсыздық</span><span class="d">Бәрі жеңіл, тақырыпты толық түсіндім</span><span class="c">0</span></button>
+<button class="rb" data-i="1" style="--c:var(--gold)"><span class="e">Тыныштық</span><span class="d">Түсіндім, бірақ сұрағым бар</span><span class="c">0</span></button>
+<button class="rb" data-i="2" style="--c:var(--fire)"><span class="e">Артық жүктеме</span><span class="d">Қиын болды, тағы түсіндіру керек</span><span class="c">0</span></button>
+</div>
+<p class="fin" id="win" data-a style="--d:3"></p>
+<p class="hw" data-a style="--d:4">Үйге: § 18 оқу · тесік бөтелке тәжірибесін баяу түсіріліммен телефонға жазып әкелу.</p>
+</section>
+
+</main>
+
+<div id="fx" aria-hidden="true"></div>
+<div id="guide" role="dialog" aria-modal="true" aria-label="Нұсқаулық"><div class="gc"><h3>Сайтты қалай басқарамыз</h3><ul><li><kbd>оң жағын басу</kbd><span>келесі бет</span></li><li><kbd>сол жағын басу</kbd><span>өткен бет</span></li><li><kbd>← →</kbd><span>немесе бос орын: бетті ауыстыру</span></li><li><kbd>M</kbd><span>мәзірге оралу</span></li><li><kbd>P</kbd><span>сабақ жоспары: беттің орнын ауыстыру немесе жасыру</span></li><li><kbd>F</kbd><span>толық экран</span></li><li><kbd>H</kbd><span>осы нұсқаулықты қайта көрсету</span></li><li><kbd>admin.html</kbd><span>тапсырмаларды өзгертетін бөлек бет</span></li></ul><p class="go">Батырмалар мен ойын ұяшықтарын басқанда бет ауыспайды. Жабу үшін кез келген жерді басыңыз.</p></div></div>
+<nav id="ctl" aria-label="Басқару"><button id="bh" aria-label="Мәзір">⌂</button><button id="bp" aria-label="Алдыңғы бет">←</button><span id="cnt">1 / 16</span><button id="bn" aria-label="Келесі бет">→</button><button id="bpl" aria-label="Сабақ жоспары">☰</button><button id="bfs" aria-label="Толық экран">⤢</button></nav>
+
+<aside id="plan" aria-label="Сабақ жоспары">
+<div style="display:flex;justify-content:space-between;align-items:center"><h3>Сабақ жоспары</h3><button id="pclose" aria-label="Жабу">✕</button></div>
+<p class="small">Атауын бассаңыз — сол бетке өтесіз. ↑ ↓ — орнын ауыстыру, ● — көрсету немесе жасыру. Бөлім жолындағы ↑ ↓ бүкіл бөлімді жылжытады. Жаңа рет осы браузерде сақталады.</p>
+<ul id="plist"></ul>
+<button class="b" id="preset" style="font-size:15px">Бастапқы ретке қайтару</button>
+<p class="small">Пернелер: → немесе бос орын — келесі, ← — алдыңғы, F — толық экран, P — осы панель, Esc — жабу.</p>
+</aside>
+
+<script src="content.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(x,d=1)=>x.toFixed(d).replace('.',',');
+const sm=u=>u<=0?0:u>=1?1:u*u*(3-2*u);
+const stage=$('#stage');
+const all=[...stage.children].filter(e=>e.classList.contains('slide'));
+const byId=Object.fromEntries(all.map(s=>[s.dataset.id,s]));
+const DEF=all.map(s=>s.dataset.id).filter(id=>id!=='hub');
+const KEY='salmaq-plan-v1';
+const S={k:3,teams:null,votes:[0,0,0],refl:[0,0,0],done:[],ai:[],aiChecked:false,asked:[],hwUsed:[],lv:'solo',lt:0};
+const C=window.SALMAQ?SALMAQ.load():{teamNames:['Лифт','Зымыран','Орбита','Комета'],names:[],hw:[],tasks:[]};
+
+/* ---------- арнайы көмекші: сызба бағыттауышы ---------- */
+function arw(g,x1,y1,x2,y2,lab){
+ const dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy);
+ if(L<8){g.style.opacity=0;return}
+ g.style.opacity=1;
+ const ux=dx/L,uy=dy/L,bx=x2-ux*18,by=y2-uy*18,px=-uy*10,py=ux*10;
+ const [ln,hd,tx]=g.children;
+ ln.setAttribute('x1',x1);ln.setAttribute('y1',y1);ln.setAttribute('x2',bx);ln.setAttribute('y2',by);
+ hd.setAttribute('d',`M${x2} ${y2}L${bx+px} ${by+py}L${bx-px} ${by-py}Z`);
+ if(tx){const left=g.dataset.side==='l';tx.setAttribute('x',x2+(left?-16:16));tx.setAttribute('y',y2+(uy>0.3?-8:uy<-0.3?10:0));tx.textContent=lab||''}
+}
+
+/* ---------- кішкентай лифт белгішелері ---------- */
+$$('.ico').forEach(el=>{
+ const t=el.dataset.t;
+ const arrow=t==='up'?'<path d="M166 84V30" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M152 42l14-18 14 18z" fill="currentColor"/>':
+  t==='down'?'<path d="M166 28v54" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M152 70l14 18 14-18z" fill="currentColor"/>':
+  t==='free'?'<path d="M166 22v62" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 8"/><path d="M152 72l14 18 14-18z" fill="currentColor"/><text x="186" y="58" fill="currentColor" font-family="JetBrains Mono" font-size="16" font-weight="700">g</text>':'';
+ const fl=t==='free'?-12:0;
+ el.innerHTML=`<rect x="64" y="6" width="76" height="100" rx="10" fill="#ffffff0a" stroke="#ffffff40" stroke-width="2"/>${t==='free'?'':'<line x1="102" y1="0" x2="102" y2="6" stroke="#ffffff55" stroke-width="2"/>'}<g transform="translate(0 ${fl})" fill="#e3ecff"><circle cx="102" cy="38" r="9"/><rect x="93" y="50" width="18" height="30" rx="7"/><path d="M97 80v12M107 80v12" stroke="#e3ecff" stroke-width="5" stroke-linecap="round"/></g><rect x="84" y="94" width="36" height="7" rx="3" fill="currentColor"/>${arrow}`;
+});
+
+/* ---------- жұлдыздар ---------- */
+const sky=(()=>{
+ const c=$('#sky'),x=c.getContext('2d');let W,H,D,st=[],off=0,toff=0;
+ function size(){D=devicePixelRatio||1;W=c.width=innerWidth*D;H=c.height=innerHeight*D;st=Array.from({length:280},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*.9+.1,p:Math.random()*6.28}))}
+ function draw(t){
+  x.clearRect(0,0,W,H);off+=(toff-off)*.035;
+  for(const s of st){const px=((s.x-off*s.z)%W+W)%W;x.globalAlpha=.25+.75*Math.abs(Math.sin(t/1700+s.p))*s.z;x.fillStyle=s.z>.86?'#ffd8c8':'#dfe8ff';const r=s.z*1.7*D;x.fillRect(px,s.y,r,r)}
+  x.globalAlpha=1;if(!RM)requestAnimationFrame(draw);
+ }
+ size();addEventListener('resize',()=>{size();if(RM)draw(0)});requestAnimationFrame(draw);
+ return{shift(i){toff=i*90*D;if(RM)requestAnimationFrame(draw)}};
+})();
+
+/* ---------- масштаб ---------- */
+function fit(){stage.style.setProperty('--k',Math.min(innerWidth/1600,innerHeight/900))}
+addEventListener('resize',fit);fit();
+
+/* ---------- жоспар (рет) ---------- */
+function loadPlan(){try{const p=JSON.parse(localStorage.getItem(KEY));if(p&&Array.isArray(p.order)){const o=p.order.filter(id=>byId[id]);DEF.forEach(id=>{if(!o.includes(id))o.push(id)});return{order:o,hidden:(p.hidden||[]).filter(id=>byId[id])}}}catch(e){}return{order:[...DEF],hidden:[]}}
+function savePlan(){try{localStorage.setItem(KEY,JSON.stringify(plan))}catch(e){}}
+let plan=loadPlan(),seq=[],cur=0,mode='hub';
+const MODES={video:['video'],games:['levels','aierr','battle'],lab:['sim','exp'],teams:['groups'],formulas:['formulas'],poll:['hook','reflect']};
+function build(){if(mode==='hub'){seq=['hub'];return}if(MODES[mode]){seq=MODES[mode];return}seq=plan.order.filter(id=>!plan.hidden.includes(id));if(!seq.length)seq=[plan.order[0]]}
+function openMode(m,id){mode=m;build();const n=id?seq.indexOf(id):0;go(n<0?0:n)}
+const isSec=id=>byId[id].hasAttribute('data-sec');
+function blocks(){const B=[];plan.order.forEach(id=>{if(isSec(id)||!B.length)B.push([id]);else B[B.length-1].push(id)});return B}
+function renderPlan(){
+ $('#plist').innerHTML=plan.order.map(id=>{const hid=plan.hidden.includes(id);return `<li class="${isSec(id)?'sec':''}${hid?' hid':''}${seq[cur]===id?' cur':''}" data-id="${id}"><span class="lab">${esc(byId[id].dataset.label)}</span><button data-m="-1" aria-label="Жоғары жылжыту">↑</button><button data-m="1" aria-label="Төмен жылжыту">↓</button><button data-h="1" aria-label="Көрсету немесе жасыру">${hid?'○':'●'}</button></li>`}).join('');
+}
+$('#plist').addEventListener('click',e=>{
+ const li=e.target.closest('li');if(!li)return;const id=li.dataset.id,b=e.target.closest('button'),curId=seq[cur];
+ if(!b){if(mode!=='lesson')openMode('lesson',id);else{const n=seq.indexOf(id);if(n>=0)go(n)}return}
+ if(b.dataset.m){
+  const m=+b.dataset.m;
+  if(isSec(id)){const B=blocks(),i=B.findIndex(x=>x[0]===id),j=i+m;if(j<0||j>=B.length)return;[B[i],B[j]]=[B[j],B[i]];plan.order=B.flat()}
+  else{const i=plan.order.indexOf(id),j=i+m;if(j<0||j>=plan.order.length)return;[plan.order[i],plan.order[j]]=[plan.order[j],plan.order[i]]}
+ }else if(b.dataset.h){const k=plan.hidden.indexOf(id);k<0?plan.hidden.push(id):plan.hidden.splice(k,1)}
+ savePlan();build();const n=seq.indexOf(curId);go(n<0?Math.min(cur,seq.length-1):n,true);
+});
+$('#preset').onclick=()=>{plan={order:[...DEF],hidden:[]};savePlan();build();go(0)};
+const planEl=$('#plan');
+function togglePlan(v){planEl.classList.toggle('open',v);if(planEl.classList.contains('open'))renderPlan()}
+$('#bpl').onclick=()=>togglePlan();$('#pclose').onclick=()=>togglePlan(false);
+
+/* ---------- навигация ---------- */
+const hooks={};
+function go(i,keep){
+ i=Math.max(0,Math.min(seq.length-1,i));
+ const prev=stage.querySelector('.slide.on'),next=byId[seq[i]];
+ if(prev&&prev!==next){prev.classList.remove('on');hooks[prev.dataset.id]?.leave?.()}
+ if(prev!==next){next.classList.add('on');hooks[next.dataset.id]?.enter?.()}
+ cur=i;document.body.dataset.mode=mode;document.body.dataset.n=seq.length;$('#cnt').textContent=(i+1)+' / '+seq.length;$('#prog').style.width=mode==='hub'?'0':((i+1)/seq.length*100)+'%';
+ sky.shift(i);if(planEl.classList.contains('open'))renderPlan();
+}
+const guideEl=$('#guide');
+function openGuide(){guideEl.classList.add('open')}
+function closeGuide(){guideEl.classList.remove('open')}
+guideEl.addEventListener('click',e=>{e.stopPropagation();closeGuide()});
+document.addEventListener('click',e=>{
+ if(guideEl.classList.contains('open')||mode==='hub')return;
+ if(e.target.closest('button,a,input,textarea,select,label,video,audio,summary,#plan,.modal'))return;
+ if(String(getSelection()))return;
+ e.clientX>innerWidth/2?go(cur+1):go(cur-1);
+});
+$('#bn').onclick=()=>go(cur+1);$('#bh').onclick=()=>openMode('hub');
+$('.hgrid').addEventListener('click',e=>{const t=e.target.closest('[data-m]');if(t)openMode(t.dataset.m)});$('#bp').onclick=()=>go(cur-1);
+async function fs(){try{document.fullscreenElement?await document.exitFullscreen():await document.documentElement.requestFullscreen()}catch(e){}}
+$('#bfs').onclick=fs;
+addEventListener('keydown',e=>{
+ const tg=e.target,tag=tg.tagName;
+ if(guideEl.classList.contains('open')){e.preventDefault();closeGuide();return}
+ if(e.key==='Escape'){closeModal();togglePlan(false);return}
+ if(tag==='TEXTAREA'||(tag==='INPUT'&&tg.type!=='range'))return;
+ if(tag==='INPUT'&&/Arrow/.test(e.key))return;
+ const k=e.key;
+ if(e.code==='KeyH'){openGuide();return}
+ if(mode==='hub'){if(k==='ArrowRight'||k==='PageDown'||(k===' '&&tag!=='BUTTON')){e.preventDefault();openMode('lesson')}return}
+ if(e.code==='KeyM'){openMode('hub');return}
+ if(k==='ArrowRight'||k==='PageDown'||(k===' '&&tag!=='BUTTON')){e.preventDefault();go(cur+1)}
+ else if(k==='ArrowLeft'||k==='PageUp'){e.preventDefault();go(cur-1)}
+ else if(k==='Home')go(0);else if(k==='End')go(seq.length-1);
+ else if(e.code==='KeyF')fs();else if(e.code==='KeyP')togglePlan();
+});
+const ctl=$('#ctl');let idle;
+function wake(){ctl.classList.remove('hide');clearTimeout(idle);idle=setTimeout(()=>ctl.classList.add('hide'),2800)}
+addEventListener('mousemove',wake);addEventListener('touchstart',wake,{passive:true});wake();
+$$('input[type=range]').forEach(r=>r.addEventListener('change',()=>r.blur()));
+
+/* ---------- 1. топқа бөлу ---------- */
+const TCOL=['var(--fire)','var(--ice)','var(--lime)','var(--gold)'];
+const TEAMS=TCOL.map((c,i)=>[C.teamNames[i]||('Топ '+(i+1)),c]);
+function mkTeams(k){S.k=k;S.teams=TEAMS.slice(0,k).map(([n,c])=>({n,c,m:[],s:0}))}
+function drawTeams(anim){
+ const box=$('#teams'),k=S.teams.length;box.style.setProperty('--c',k);
+ box.innerHTML=S.teams.map((t,j)=>`<div class="team" style="--tc:${t.c}"><h3>${esc(t.n)}</h3><div class="ms">${t.m.map((m,i)=>`<button class="mem${S.asked.includes(m)?' asked':''}" data-n="${esc(m)}" data-t="${j}" style="animation-delay:${anim?(i*k+j)*70:0}ms">${S.asked.includes(m)?'✓ ':''}${esc(m)}</button>`).join('')}</div><p class="small">${t.m.length} оқушы</p></div>`).join('');
+ $$('#tcount .b').forEach(b=>b.classList.toggle('on',+b.dataset.v===S.k));
+}
+$('#tcount').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;S.k=+b.dataset.v;S.asked=[];doSplit(false)});
+function doSplit(anim){
+ const names=$('#names').value.split('\n').map(s=>s.trim()).filter(Boolean);
+ for(let i=names.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[names[i],names[j]]=[names[j],names[i]]}
+ mkTeams(S.k);names.forEach((n,i)=>S.teams[i%S.k].m.push(n));drawTeams(anim);drawHwc();
+}
+$('#split').onclick=()=>{S.asked=[];doSplit(true)};
+/* үй жұмысын сұрау */
+const total=()=>S.teams.reduce((a,t)=>a+t.m.length,0);
+function drawHwc(){$('#hwc').textContent=S.asked.length+' / '+total()+' оқушыдан сұралды'}
+function hwAsk(name,ti){
+ if(!C.hw.length)return;
+ let pool=C.hw.map((_,i)=>i).filter(i=>!S.hwUsed.includes(i));
+ if(!pool.length){S.hwUsed=[];pool=C.hw.map((_,i)=>i)}
+ const qi=pool[Math.floor(Math.random()*pool.length)];S.hwUsed.push(qi);
+ if(!S.asked.includes(name))S.asked.push(name);
+ const t=S.teams[ti]||{n:'',c:'var(--ink)'};
+ $('#hwk').textContent=name+' · '+t.n+' · '+(qi+1)+'-сұрақ';
+ $('#hwq').textContent=C.hw[qi].q;$('#hwa').textContent=C.hw[qi].a;
+ $('#hwa').classList.remove('show');$('#hws').style.display='';
+ $('#hwm').classList.add('open');drawTeams(false);drawHwc();
+}
+$('#hws').onclick=()=>{$('#hwa').classList.add('show');$('#hws').style.display='none'};
+$('#hwx').onclick=()=>$('#hwm').classList.remove('open');
+let spin=0;
+function pickRandom(){
+ let all=S.teams.flatMap((t,ti)=>t.m.map(n=>[n,ti])).filter(([n])=>!S.asked.includes(n));
+ if(!all.length){S.asked=[];all=S.teams.flatMap((t,ti)=>t.m.map(n=>[n,ti]))}
+ if(!all.length||spin)return;
+ const win=all[Math.floor(Math.random()*all.length)],chips=$$('#teams .mem');
+ const steps=RM?1:14;let k=0;
+ spin=1;
+ (function tick(){
+  chips.forEach(c=>c.classList.remove('hl'));
+  if(k>=steps){spin=0;hwAsk(win[0],win[1]);return}
+  const c=chips[Math.floor(Math.random()*chips.length)];if(c)c.classList.add('hl');
+  k++;setTimeout(tick,70+k*14);
+ })();
+}
+$('#hwn').onclick=()=>{$('#hwm').classList.remove('open');pickRandom()};
+$('#pick').onclick=pickRandom;
+$('#teams').addEventListener('click',e=>{const m=e.target.closest('.mem');if(m)hwAsk(m.dataset.n,+m.dataset.t)});
+hooks.groups={enter(){drawTeams(false);drawHwc()},leave(){$('#hwm').classList.remove('open')}};
+
+/* ---------- 1. дауыс беру ---------- */
+function drawVotes(){const mx=Math.max(1,...S.votes);$$('#vote .opt').forEach((b,i)=>{b.querySelector('i').style.width=S.votes[i]/mx*100+'%';b.querySelector('b').textContent=S.votes[i]})}
+$('#vote').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;S.votes[+b.dataset.i]++;drawVotes()});
+$('#vote').addEventListener('contextmenu',e=>{const b=e.target.closest('.opt');if(!b)return;e.preventDefault();const i=+b.dataset.i;S.votes[i]=Math.max(0,S.votes[i]-1);drawVotes()});
+
+/* ---------- 2. анимациялық бейне ---------- */
+const V=(()=>{
+ const CH=[
+  {d:18,t:'Тірек',x:'Таразыда тұрған адамға екі күш әсер етеді: Жердің тартуы mg төмен және тіректің реакция күші N жоғары. Тыныштықта олар бір-бірін теңгереді, сондықтан дене қозғалмайды. Массасы 60 кг болса, mg = 588 Н.',f:'N = mg',P:588,a:0},
+  {d:18,t:'Салмақ',x:'Енді назар аударыңыз: дене тіректі төмен қарай басады. Дәл осы күш — дененің салмағы P. Ол денеге емес, тірекке түсіріледі. Ньютонның III заңы бойынша P мен N модулі тең, бағыты қарама-қарсы.',f:'P = N = mg',P:588,a:0},
+  {d:22,t:'Жоғары үдеу',x:'Лифт жоғары қарай үдей қозғалды, үдеуі 2 м/с². Таразы көбірек көрсетеді: сіз еденге қаттырақ басасыз. Салмақ P = m(g + a), яғни 708 Н. Мұны артық жүктеме дейміз.',f:'P = m(g + a)',P:708,a:2},
+  {d:22,t:'Тоқтар сәт',x:'Жоғарғы қабатқа жақындағанда лифт тежеледі. Қозғалыс жоғары жалғасады, бірақ үдеу төмен бағытталады. Енді P = m(g − a), бұл 468 Н. Денең дәл осы сәтте жеңілдейді: басты сұрақтың жауабы осында.',f:'P = m(g − a)',P:468,a:-2},
+  {d:18,t:'Еркін құлау',x:'Ойша тәжірибе: трос үзілді. Лифт пен адам бірге g үдеуімен құлайды. Адам еденге баспайды, таразы нөлді көрсетеді. Бұл салмақсыздық. Шын лифттерде қауіпсіздік тежегіші бар.',f:'a = g ⇒ P = 0',P:0,a:-9.8},
+  {d:22,t:'Орбитада',x:'Ғарышта да гравитация бар: ХҒС биіктігінде g ≈ 8,7 м/с². Станция мен ғарышкер Жерді айнала бірге еркін құлап барады, тірек жоқ, сондықтан салмақ нөлге тең. Салмақсыздық — гравитацияның жоқтығы емес, еркін құлау.',f:'a = g ⇒ P = 0',P:0,a:-8.7}
+ ];
+ let acc=0;const ST=CH.map(c=>{const s=acc;acc+=c.d;return s}),T=acc;
+ const E=id=>document.getElementById(id);
+ const floors=E('floors');
+ floors.innerHTML=Array.from({length:7},(_,k)=>{const y=k*160-140;return `<line x1="740" y1="${y}" x2="1020" y2="${y}" stroke="#ffffff26" stroke-width="2"/><circle cx="726" cy="${y-16}" r="4" fill="#f6c45399"/>`}).join('');
+ const vch=E('vch');
+ vch.innerHTML=CH.map((c,i)=>`<button data-i="${i}"><i><span></span></i>${i+1}. ${esc(c.t)}</button>`).join('');
+ const segs=[...vch.children];
+ /* ElevenLabs дауысының файлын media/ папкасына салып, мына жолға жазыңыз, мысалы 'media/dauys.mp3'. Дауыс бейнемен бірге ойнайды. */
+ const VOICE='';
+ const au=VOICE?new Audio(VOICE):null;
+ let t=0,play=false,last=0,ci=-1,raf=0;
+ const idx=t=>{let i=CH.length-1;while(i>0&&t<ST[i])i--;return i};
+ const P=t=>{const i=idx(t),p=i?CH[i-1].P:CH[0].P;return p+(CH[i].P-p)*sm((t-ST[i])/.8)};
+ const vmax=220,A=90;
+ function pos(t){
+  const s2=ST[2],d2=CH[2].d,s3=ST[3],d3=CH[3].d,s4=ST[4];
+  if(t<s2)return 0;
+  if(t<s3){const u=t-s2;return vmax*u*u/(2*d2)}
+  const S3=vmax*d2/2;
+  if(t<s4){const u=t-s3;return S3+vmax*(u-u*u/(2*d3))}
+  const S4=S3+vmax*d3/2,u=Math.min(t,ST[5])-s4;return S4-A*u*u/2;
+ }
+ const gx=s=>1160+s/ST[5]*262,gy=p=>420-p/800*220;
+ function caption(i){
+  E('vt').textContent=CH[i].t;E('vx').textContent=CH[i].x;E('vfm').textContent=CH[i].f;
+  segs.forEach((s,j)=>s.classList.toggle('cur',j===i));
+  if(!RM)['vt','vx','vfm'].forEach((id,k)=>E(id).animate([{opacity:0,transform:'translateY(18px)',filter:'blur(6px)'},{opacity:1,transform:'none',filter:'none'}],{duration:700,delay:k*90,easing:'cubic-bezier(.16,.8,.2,1)',fill:'backwards'}));
+ }
+ function render(){
+  const i=idx(t);if(i!==ci){ci=i;caption(i)}
+  segs.forEach((s,j)=>{s.querySelector('span').style.width=(t>=ST[j]+CH[j].d?100:t<ST[j]?0:(t-ST[j])/CH[j].d*100)+'%'});
+  const p=P(t),k=.18,L=p*k;
+  // күштер сызбасы
+  arw(E('aN'),380,210,380,210-L,'N = '+Math.round(p)+' Н');
+  if(i===0){arw(E('aMg'),380,210,380,210+588*k,'mg = 588 Н');E('aP').style.opacity=0}
+  else{E('aMg').style.opacity=0;arw(E('aP'),380,260,380,260+L,'P = '+Math.round(p)+' Н')}
+  // лифт
+  const off=((pos(t)%160)+160)%160;floors.setAttribute('transform',`translate(0 ${off})`);
+  let fall=0;if(t>=ST[4]){const u=Math.min(t,ST[5])-ST[4];fall=A*u*u/2}
+  E('cabT').setAttribute('transform',`translate(0 ${-fall})`);
+  E('rd').textContent=Math.round(p)+' Н';
+  const fl=t>=ST[4]?Math.min(10,(t-ST[4])*14):0;E('per').setAttribute('transform',`translate(0 ${-fl})`);
+  const vdir=(i===2||i===3)?1:i===4?-1:0,dir=E('dir');
+  dir.setAttribute('opacity',vdir?1:0);dir.setAttribute('transform',vdir<0?'rotate(180 962 220)':'');
+  const a=(i>=2&&i<=4)?CH[i].a:0;
+  arw(E('aA'),715,300,715,300-(a?Math.sign(a)*(36+Math.abs(a)*11):0),a?'a = '+fmt(Math.abs(a))+' м/с²':'');
+  // график
+  const tg=Math.min(t,ST[5]);let pts='';for(let s=0;s<tg;s+=.2)pts+=gx(s).toFixed(1)+','+gy(P(s)).toFixed(1)+' ';
+  pts+=gx(tg).toFixed(1)+','+gy(P(tg)).toFixed(1);E('gpl').setAttribute('points',pts);
+  E('gdot').setAttribute('cx',gx(tg));E('gdot').setAttribute('cy',gy(P(tg)));
+  // ғарыш
+  const k6=sm((t-ST[5])/1.2);E('part1').style.opacity=1-k6;E('space').style.opacity=k6;
+  if(k6>0){
+   const u=Math.min(1,(t-ST[5])/CH[5].d),th=(-112+40*u)*Math.PI/180,cx=1060,cy=1260,R=880;
+   const sx=cx+R*Math.cos(th),sy=cy+R*Math.sin(th);
+   E('iss').setAttribute('transform',`translate(${sx} ${sy}) rotate(${th*180/Math.PI+90})`);
+   E('issl').setAttribute('x',sx-20);E('issl').setAttribute('y',sy-34);
+   arw(E('aG'),sx,sy,sx+(cx-sx)/R*115,sy+(cy-sy)/R*115,'g ≈ 8,7 м/с²');
+   arw(E('aV'),sx,sy,sx-Math.sin(th)*125,sy+Math.cos(th)*125,'v');
+  }
+ }
+ function btn(){E('vpp').textContent=play?'❚❚':'▶'}
+ function loop(ts){if(!play){raf=0;return}if(last)t+=Math.min(.05,(ts-last)/1000);last=ts;if(t>=T){t=T;play=false;btn()}render();raf=requestAnimationFrame(loop)}
+ function start(){if(t>=T)t=0;play=true;last=0;btn();if(au){try{au.currentTime=t}catch(e){}au.play().catch(()=>{})}if(!raf)raf=requestAnimationFrame(loop)}
+ function pause(){play=false;btn();if(au)au.pause()}
+ E('vpp').onclick=()=>play?pause():start();
+ E('vre').onclick=()=>{t=0;ci=-1;render();start()};
+ vch.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t=ST[+b.dataset.i]+.01;render();start()});
+ render();
+ return{enter(){if(t>=T){t=0;ci=-1}render();if(!RM)start()},leave:pause};
+})();
+hooks.video=V;
+(()=>{const v=$('#v1');v.addEventListener('error',()=>{v.style.display='none';$('#v1m').style.display='flex'});
+ hooks.vid1={leave(){v.pause()}}})();
+
+/* ---------- 3. симулятор ---------- */
+const SIM=(()=>{
+ const sa=$('#sa'),smm=$('#sm'),g=9.8;let tw=0;
+ function upd(){
+  const a=+sa.value,m=+smm.value,P=Math.max(0,m*(g+a)),n=P/(m*g);
+  $('#oa').textContent=(a>0?'+':'')+fmt(a)+' м/с²';$('#om').textContent=m+' кг';
+  $('#seq').textContent=Math.abs(a)<.05?`P = mg = ${m} · 9,8 = ${Math.round(P)} Н`:a>0?`P = m(g + a) = ${m} · (9,8 + ${fmt(a)}) = ${Math.round(P)} Н`:`P = m(g − a) = ${m} · (9,8 − ${fmt(-a)}) = ${Math.round(P)} Н`;
+  $('#sP').textContent=Math.round(P)+' Н';$('#sK').textContent=fmt(P/g)+' кг';$('#sRd').textContent=Math.round(P)+' Н';
+  const st=$('#sst');
+  if(P<1){st.textContent='Салмақсыздық · P = 0';st.style.color='var(--lime)'}
+  else if(a>.05){st.textContent='Артық жүктеме · n = '+fmt(n);st.style.color='var(--fire)'}
+  else if(a<-.05){st.textContent='Салмақ азайды · n = '+fmt(n);st.style.color='var(--ice)'}
+  else{st.textContent='Қалыпты салмақ · n = 1,0';st.style.color='var(--ink)'}
+  const per=$('#sPer');
+  if(P<1)per.style.transform='translateY(-22px) rotate(-4deg)';
+  else{const sy=1-Math.min(.14,Math.max(0,n-1)*.045);per.style.transform=`scale(1,${sy})`}
+  per.style.transformOrigin='230px 516px';per.style.transformBox='view-box';
+  arw($('#sA'),445,300,445,300-(Math.abs(a)<.05?0:Math.sign(a)*(30+Math.min(Math.abs(a),30)*5)),'');
+ }
+ function to(v){
+  cancelAnimationFrame(tw);const a0=+sa.value,t0=performance.now(),D=RM?1:650;
+  const step=ts=>{const u=Math.min(1,(ts-t0)/D);sa.value=a0+(v-a0)*sm(u);upd();if(u<1)tw=requestAnimationFrame(step)};tw=requestAnimationFrame(step);
+ }
+ sa.addEventListener('input',upd);smm.addEventListener('input',upd);
+ $('#pre').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b)to(+b.dataset.v)});
+ upd();return{enter:upd};
+})();
+hooks.sim=SIM;
+$$('[data-rev]').forEach(b=>b.onclick=()=>{b.nextElementSibling.classList.add('show');b.remove()});
+
+/* ---------- 4. деңгейлі тапсырмалар ---------- */
+const LV={solo:['Жеке','var(--ice)'],duo:['Жұптық','var(--gold)'],group:['Топтық','var(--fire)']};
+function drawLv(){
+ const list=C.tasks.filter(t=>t.lvl===S.lv);
+ if(S.lt>=list.length)S.lt=0;
+ $$('#lvt .b').forEach(b=>b.classList.toggle('on',b.dataset.l===S.lv));
+ const col=LV[S.lv][1];
+ $('#lvn').style.setProperty('--c',col);$('#lvp').style.setProperty('--c',col);
+ $('#lvp').classList.remove('rv');
+ $('#lvn').innerHTML=list.map((t,i)=>'<button data-i="'+i+'" class="'+(i===S.lt?'on':'')+'">'+esc(t.t)+(t.team?'<small>'+esc(t.team)+' тобы</small>':'')+'</button>').join('')||'<p class="small">Бұл деңгейде тапсырма жоқ. admin.html арқылы қосуға болады.</p>';
+ const t=list[S.lt];
+ if(!t){$('#lvp').innerHTML='';return}
+ $('#lvp').innerHTML='<h3>'+esc(LV[S.lv][0])+(t.team?' · '+esc(t.team)+' тобы':'')+' · '+(+t.pts||0)+' ұпай</h3><p class="lq'+(t.q.length>420?' long':'')+'">'+esc(t.q)+'</p><button class="b" id="lvs" style="align-self:start">Жауабын көрсету</button><p class="la" id="lva">'+esc(t.a)+'</p><div class="awd" id="lvw">'+S.teams.map((tm,j)=>'<button class="b" data-t="'+j+'" style="border-color:'+tm.c+';color:'+tm.c+'">+'+(+t.pts||0)+' · '+esc(tm.n)+'</button>').join('')+'<button class="b" data-t="-1">Ешкім</button></div>';
+}
+$('#lvt').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;S.lv=b.dataset.l;S.lt=0;drawLv()});
+$('#lvn').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;S.lt=+b.dataset.i;drawLv()});
+$('#lvp').addEventListener('click',e=>{
+ if(e.target.id==='lvs'){$('#lva').classList.add('show');$('#lvp').classList.add('rv');$('#lvw').classList.add('show');e.target.style.display='none';return}
+ const b=e.target.closest('#lvw [data-t]');if(!b)return;
+ const j=+b.dataset.t,t=C.tasks.filter(x=>x.lvl===S.lv)[S.lt];
+ if(j>=0&&S.teams[j]){S.teams[j].s+=(+t.pts||0);b.textContent='✓ '+b.textContent}
+});
+hooks.levels={enter:drawLv};
+
+/* ---------- 4. ЖИ қатесі ---------- */
+const AI=[
+ ['Салмақ — дененің Жерге тартылуы салдарынан тірекке немесе аспаға әсер ететін күш.'],
+ ['Салмақ пен ауырлық күші — бір күш, екеуі де денеге түсіріледі.','Ауырлық күші денеге, ал салмақ тірекке немесе аспаға түсіріледі.'],
+ ['Тыныштықта тұрған дене үшін P = mg.'],
+ ['Салмақ килограммен өлшенеді.','Салмақ — күш, ол ньютонмен (Н) өлшенеді. Килограмм — масса бірлігі.'],
+ ['Лифт жоғары қарай үдей қозғалса, салмақ артады: P = m(g + a).'],
+ ['Лифт төмен қарай үдей қозғалғанда да салмақ артады.','Кемиді: P = m(g − a).'],
+ ['ХҒС-тағы ғарышкерлер салмақсыз, өйткені ғарышта гравитация жоқ.','Орбитада g ≈ 8,7 м/с². Станция ғарышкермен бірге еркін құлап барады.'],
+ ['Еркін құлау кезінде a = g, сондықтан P = 0 — бұл салмақсыздық.']
+];
+function drawAI(){
+ $('#ailines').innerHTML=AI.map(([s,w],i)=>{
+  const sel=S.ai.includes(i);let cls='ln',why='';
+  if(S.aiChecked){if(w){cls+=' bad';why=`<span class="why">${sel?'✓ Табылды. ':'✗ Байқалмады. '}${esc(w)}</span>`}else if(sel){cls+=' ok';why='<span class="why">Бұл сөйлем дұрыс еді.</span>'}}
+  else if(sel)cls+=' sel';
+  return `<button class="${cls}" data-i="${i}">${esc(s)}${why}</button>`}).join('');
+ const found=S.ai.filter(i=>AI[i][1]).length;
+ $('#aisc').textContent=S.aiChecked?`Табылды: ${found} / 4`:`Белгіленді: ${S.ai.length}`;
+}
+$('#ailines').addEventListener('click',e=>{const b=e.target.closest('.ln');if(!b||S.aiChecked)return;const i=+b.dataset.i,k=S.ai.indexOf(i);k<0?S.ai.push(i):S.ai.splice(k,1);drawAI()});
+$('#aichk').onclick=()=>{S.aiChecked=true;drawAI()};
+$('#airst').onclick=()=>{S.ai=[];S.aiChecked=false;drawAI()};
+
+/* ---------- 4. командалық жарыс ---------- */
+const QS=[
+ [100,'Ұғым','Салмақ қандай бірлікпен өлшенеді? Ал масса ше?','Салмақ — ньютонмен (Н), масса — килограммен (кг).'],
+ [100,'Тыныштық','Массасы 50 кг оқушы еденде тыныш тұр. Оның салмағы қанша? (g = 10 м/с²)','P = mg = 50 · 10 = 500 Н'],
+ [200,'Лифт жоғары','Лифт 2 м/с² үдеумен жоғары көтеріліп барады. Массасы 60 кг адамның салмағы қанша? (g = 10 м/с²)','P = m(g + a) = 60 · 12 = 720 Н'],
+ [200,'Лифт төмен','Лифт 2 м/с² үдеумен төмен түсіп барады. Массасы 60 кг адамның салмағы қанша? (g = 10 м/с²)','P = m(g − a) = 60 · 8 = 480 Н'],
+ [300,'Байқоңыр','Байқоңырдан ұшқан зымыран 30 м/с² үдеумен көтеріледі. Массасы 70 кг ғарышкердің салмағы қанша және ол неше есе артты? (g = 10 м/с²)','P = 70 · (10 + 30) = 2800 Н — 4 есе артық (n = 4)'],
+ [300,'Орбита','ХҒС биіктігінде g ≈ 8,7 м/с². Олай болса, неге ғарышкерлер салмақсыз?','Станция мен ғарышкер бірге еркін құлап барады (a = g), сондықтан P = 0']
+];
+let openQ=-1;
+function drawSB(){$('#sb').innerHTML=S.teams.map((t,i)=>`<div class="sbt" style="--tc:${t.c}"><b>${esc(t.n)}</b><span>${t.s}</span><button data-minus="${i}" aria-label="${esc(t.n)}: 100 ұпай азайту">−</button></div>`).join('')}
+function drawCards(){$('#cards').innerHTML=QS.map((q,i)=>`<button class="qc${S.done.includes(i)?' done':''}" data-i="${i}"><span class="pt">${q[0]}</span><span class="tp">${esc(q[1])}</span></button>`).join('')}
+$('#sb').addEventListener('click',e=>{const b=e.target.closest('[data-minus]');if(!b)return;const t=S.teams[+b.dataset.minus];t.s=Math.max(0,t.s-100);drawSB()});
+$('#cards').addEventListener('click',e=>{
+ const b=e.target.closest('.qc');if(!b)return;openQ=+b.dataset.i;const q=QS[openQ];
+ $('#mpt').textContent=q[0]+' ұпай · '+q[1];$('#mq').textContent=q[2];$('#ma').textContent=q[3];$('#ma').classList.remove('show');$('#mshow').style.display='';
+ $('#maw').innerHTML=S.teams.map((t,j)=>`<button class="b" data-t="${j}" style="border-color:${t.c};color:${t.c}">+${q[0]} · ${esc(t.n)}</button>`).join('')+'<button class="b" data-t="-1">Ешкім</button>';
+ $('#modal').classList.add('open');
+});
+$('#mshow').onclick=()=>{$('#ma').classList.add('show');$('#mshow').style.display='none'};
+$('#maw').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;const j=+b.dataset.t;if(j>=0)S.teams[j].s+=QS[openQ][0];if(!S.done.includes(openQ))S.done.push(openQ);closeModal();drawSB();drawCards()});
+function closeModal(){$('#modal').classList.remove('open');$('#hwm').classList.remove('open');const vm=$('#vmodal');if(vm){vm.classList.remove('open');$('#evid').pause()}}
+/* Мұғалім өз бейнесін media/ папкасына салып, мына жолға атын жазса, бетте «Тәжірибе бейнесі» батырмасы шығады, мысалы 'media/tajiribe.mp4' */
+const EXP_VIDEO='';
+(()=>{const v=$('#evid'),btn=$('#evbtn');v.addEventListener('loadedmetadata',()=>{btn.hidden=false});if(EXP_VIDEO)v.src=EXP_VIDEO;btn.onclick=()=>{$('#vmodal').classList.add('open');v.play().catch(()=>{})}})();
+hooks.exp={leave:closeModal};
+hooks.battle={enter(){drawSB();drawCards()},leave:closeModal};
+
+/* ---------- 5. рефлексия ---------- */
+function drawRefl(){$$('#rf .rb').forEach((b,i)=>b.querySelector('.c').textContent=S.refl[i])}
+$('#rf').addEventListener('click',e=>{const b=e.target.closest('.rb');if(!b)return;S.refl[+b.dataset.i]++;drawRefl()});
+$('#rf').addEventListener('contextmenu',e=>{const b=e.target.closest('.rb');if(!b)return;e.preventDefault();const i=+b.dataset.i;S.refl[i]=Math.max(0,S.refl[i]-1);drawRefl()});
+function drawWin(){
+ const t=[...S.teams].sort((a,b)=>b.s-a.s),w=$('#win');
+ if(!t.length||t[0].s===0){w.innerHTML='<b>Миссия орындалды!</b>';return}
+ const top=t.filter(x=>x.s===t[0].s);
+ w.innerHTML=`<b>Миссия орындалды!</b> ${top.length>1?'Жеңімпаз экипаждар':'Жеңімпаз экипаж'} — ${top.map(x=>`<span style="color:${x.c};font-weight:800">${esc(x.n)}</span>`).join(', ')} · ${t[0].s} ұпай`;
+}
+hooks.reflect={enter(){drawRefl();drawWin()}};
+
+/* ---------- іске қосу ---------- */
+const H=window.claude?.hot;
+function boot(d){
+ if(d&&d.S)Object.assign(S,d.S);
+ if(!S.teams){$('#names').value=C.names.join('\n');doSplit(false)}
+ build();drawTeams(false);drawVotes();drawAI();drawRefl();
+ mode='hub';build();go(0);openGuide();
+}
+H?.snapshot?.(()=>({S,cur:seq[cur]}));
+H?.ready?H.ready(boot):boot(H?.data??{});
+}
+</script>
+</body>
+</html>

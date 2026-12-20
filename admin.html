@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Сабақ мазмұнын өзгерту</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04060c;--ink:#eef2ff;--dim:#8f99b8;--soft:#c9d1ea;--line:#ffffff24;--card:#ffffff09;--fire:#ff6b3d;--ice:#7fd8ff;--lime:#c9f27a;--gold:#f6c453;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(60% 40% at 85% 0,#1b2a5e55,transparent 70%),var(--bg);color:var(--ink);font:17px/1.5 Manrope,system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 120px}
+h1{font:800 30px/1.1 Montserrat,Manrope,Arial,sans-serif;margin:0 0 6px}
+h2{font:800 22px Montserrat,Manrope,Arial,sans-serif;margin:34px 0 4px}
+.sub{color:var(--dim);margin:0 0 14px}
+.top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 4px}
+button,.btn{font:700 16px Manrope,sans-serif;color:var(--ink);background:#ffffff10;border:1px solid var(--line);border-radius:12px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block;min-height:44px}
+button:hover,.btn:hover{background:#ffffff1e}
+button.p{background:var(--fire);border-color:transparent;color:#1b0a03}
+button.sm{min-height:36px;padding:4px 12px}
+textarea,input,select{width:100%;font:16px/1.45 Manrope,sans-serif;color:var(--ink);background:#ffffff0a;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+textarea{resize:vertical;min-height:60px}
+:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
+label{display:block;color:var(--dim);font-size:14px;margin:8px 0 3px}
+.item{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:14px 16px;margin:12px 0}
+.item .bar{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.item .bar b{flex:1;color:var(--gold)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:150px 1fr 110px;gap:12px}
+.teams{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#msg{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#0d1630;border:1px solid var(--lime);color:var(--lime);padding:10px 20px;border-radius:99px;opacity:0;transition:opacity .3s;pointer-events:none;z-index:5}
+#msg.on{opacity:1}
+#msg.err{border-color:var(--fire);color:var(--fire)}
+.savebar{position:fixed;left:0;right:0;bottom:0;background:#070b16ee;backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+@media(max-width:700px){.row,.row3,.teams{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Сабақ мазмұнын өзгерту</h1>
+<p class="sub">Мұнда өзгерткен нәрсе осы браузерде сақталады және сабақ сайтына (index.html) дәл осы компьютерде көрінеді. Басқа компьютерде көрсету үшін «Файлға сақтау» арқылы файл алып, сол жақта «Файлдан жүктеу» түймесін басыңыз.</p>
+<div class="top"><a class="btn" href="index.html">← Сабақ сайтына өту</a><button id="exp">Файлға сақтау</button><button id="imp">Файлдан жүктеу</button><button id="rst">Бастапқыға қайтару</button><input type="file" id="file" accept="application/json,.json" hidden></div>
+
+<h2>Оқушылар тізімі</h2>
+<p class="sub">Әр жолға бір оқушы. Сайтта осы аттар топқа бөлінеді және үй жұмысын сұрауда қолданылады.</p>
+<textarea id="names" rows="10" spellcheck="false"></textarea>
+
+<h2>Топ атаулары</h2>
+<div class="teams" id="teams"></div>
+
+<h2>Үй жұмысын сұрау</h2>
+<p class="sub">Сұрақтардың орнын ауыстыруға, өзгертуге, жаңасын қосуға болады. Сайтта оқушыға кездейсоқ сұрақ түседі.</p>
+<div id="hw"></div>
+<button id="addhw">+ Сұрақ қосу</button>
+
+<h2>Тапсырмалар</h2>
+<p class="sub">Деңгейі: жеке, жұптық немесе топтық. Тапсырманың орнын ↑ ↓ батырмаларымен өзгертіңіз. «Топ» өрісіне топтың атын жазсаңыз, тапсырма сол топқа арналған болып көрсетіледі (міндетті емес).</p>
+<div id="tasks"></div>
+<button id="addtask">+ Тапсырма қосу</button>
+</div>
+
+<div class="savebar"><button class="p" id="save">Сақтау</button></div>
+<div id="msg" role="status"></div>
+
+<script src="content.js"></script>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+let C=SALMAQ.load();
+const LV={solo:'Жеке',duo:'Жұптық',group:'Топтық'};
+function flash(t,err){const m=$('#msg');m.textContent=t;m.className=err?'on err':'on';clearTimeout(flash.t);flash.t=setTimeout(()=>m.className='',2200)}
+function collect(){
+ C.names=$('#names').value.split('\n').map(s=>s.trim()).filter(Boolean);
+ C.teamNames=[...document.querySelectorAll('#teams input')].map(i=>i.value.trim()||i.placeholder);
+ C.hw=[...document.querySelectorAll('#hw .item')].map(e=>({q:e.querySelector('.q').value.trim(),a:e.querySelector('.a').value.trim()})).filter(x=>x.q);
+ C.tasks=[...document.querySelectorAll('#tasks .item')].map(e=>{
+  const o={lvl:e.querySelector('.lvl').value,pts:Math.max(0,parseInt(e.querySelector('.pts').value,10)||0),t:e.querySelector('.t').value.trim(),q:e.querySelector('.q').value.trim(),a:e.querySelector('.a').value.trim()};
+  const tm=e.querySelector('.team').value.trim();if(tm)o.team=tm;return o}).filter(x=>x.q);
+}
+function render(){
+ $('#names').value=C.names.join('\n');
+ $('#teams').innerHTML='';
+ for(let i=0;i<4;i++){const d=document.createElement('div');d.innerHTML='<label>'+(i+1)+'-топ</label><input maxlength="24">';const inp=d.querySelector('input');inp.value=C.teamNames[i]||'';inp.placeholder='Топ '+(i+1);$('#teams').appendChild(d)}
+ const hw=$('#hw');hw.innerHTML='';
+ C.hw.forEach((x,i)=>{
+  const e=document.createElement('div');e.className='item';
+  e.innerHTML='<div class="bar"><b>'+(i+1)+'-сұрақ</b><button class="sm" data-m="-1" aria-label="Жоғары">↑</button><button class="sm" data-m="1" aria-label="Төмен">↓</button><button class="sm" data-d="1">Өшіру</button></div><label>Сұрақ</label><textarea class="q" rows="2"></textarea><label>Жауабы</label><textarea class="a" rows="2"></textarea>';
+  e.querySelector('.q').value=x.q;e.querySelector('.a').value=x.a;hw.appendChild(e)});
+ const tk=$('#tasks');tk.innerHTML='';
+ C.tasks.forEach((x,i)=>{
+  const e=document.createElement('div');e.className='item';
+  e.innerHTML='<div class="bar"><b>'+(i+1)+'. '+LV[x.lvl]+'</b><button class="sm" data-m="-1" aria-label="Жоғары">↑</button><button class="sm" data-m="1" aria-label="Төмен">↓</button><button class="sm" data-d="1">Өшіру</button></div>'
+   +'<div class="row3"><div><label>Деңгей</label><select class="lvl"><option value="solo">Жеке</option><option value="duo">Жұптық</option><option value="group">Топтық</option></select></div><div><label>Атауы</label><input class="t" maxlength="80"></div><div><label>Ұпай</label><input class="pts" type="number" min="0" step="50"></div></div>'
+   +'<label>Топ (міндетті емес)</label><input class="team" maxlength="24">'
+   +'<label>Тапсырма мәтіні</label><textarea class="q" rows="4"></textarea><label>Жауабы</label><textarea class="a" rows="3"></textarea>';
+  e.querySelector('.lvl').value=x.lvl;e.querySelector('.t').value=x.t||'';e.querySelector('.pts').value=x.pts||0;e.querySelector('.team').value=x.team||'';e.querySelector('.q').value=x.q;e.querySelector('.a').value=x.a;tk.appendChild(e)});
+}
+function listClick(key,e){
+ const b=e.target.closest('button');if(!b)return;const it=b.closest('.item');
+ collect();const list=C[key],i=[...it.parentNode.children].indexOf(it);
+ if(b.dataset.d){if(confirm('Өшіруді растайсыз ба?'))list.splice(i,1);else return}
+ else if(b.dataset.m){const j=i+ +b.dataset.m;if(j<0||j>=list.length)return;[list[i],list[j]]=[list[j],list[i]]}
+ else return;
+ render();
+}
+$('#hw').addEventListener('click',e=>listClick('hw',e));
+$('#tasks').addEventListener('click',e=>listClick('tasks',e));
+$('#addhw').onclick=()=>{collect();C.hw.push({q:'Жаңа сұрақ',a:''});render();window.scrollTo(0,document.body.scrollHeight)};
+$('#addtask').onclick=()=>{collect();C.tasks.push({lvl:'solo',pts:100,t:'Жаңа тапсырма',q:'Тапсырма мәтіні',a:'Жауабы'});render();window.scrollTo(0,document.body.scrollHeight)};
+$('#save').onclick=()=>{collect();flash(SALMAQ.save(C)?'Сақталды. Сабақ сайтын жаңартыңыз (F5)':'Сақтау мүмкін болмады: браузер рұқсат бермейді',!1)};
+$('#rst').onclick=()=>{if(confirm('Барлық өзгерісті өшіріп, бастапқы мазмұнға қайтарамыз ба?')){SALMAQ.reset();C=SALMAQ.load();render();flash('Бастапқы мазмұн қайтарылды')}};
+$('#exp').onclick=()=>{collect();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(C,null,1)],{type:'application/json'}));a.download='sabaq-mazmuny.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('#imp').onclick=()=>$('#file').click();
+$('#file').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(!o||!Array.isArray(o.tasks)||!Array.isArray(o.hw)||!Array.isArray(o.names))throw 0;C=Object.assign(SALMAQ.load(),o);render();flash('Файл жүктелді. «Сақтау» батырмасын басыңыз')}catch(x){flash('Файл дұрыс емес',true)}};r.readAsText(f);e.target.value=''};
+render();
+})();
+</script>
+</body>
+</html>
